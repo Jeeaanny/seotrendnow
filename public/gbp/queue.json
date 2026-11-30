@@ -1,0 +1,40 @@
+{
+  "_note": "Weekly GBP post queue. A Zapier workflow reads this every Wednesday 11:00 PM Singapore time and publishes the entry whose date matches. Text: 50-100 words, no links. cta: LEARN_MORE, BOOK, CALL, SIGN_UP, ORDER or SHOP.",
+  "posts": [
+    {
+      "date": "2026-12-02",
+      "text": "Closed on Christmas or New Year's Day? Tell Google now.\n\nIf your profile says you're open and you're not, customers drive over, call a line nobody answers, or leave a bad review.\n\nIt takes two minutes:\n1. Open your Google Business Profile and click Edit profile.\n2. Go to Hours, then Special hours.\n3. Pick the holiday, then set your hours or mark yourself closed.\n\nYour regular hours stay the same. Want your profile working harder in 2027? See how I handle local SEO.",
+      "cta": "LEARN_MORE",
+      "url": "https://seotrendnow.online/services/local-seo/",
+      "image": "https://seotrendnow.online/gbp/gbp-2026-12-02-holiday-hours.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "text": "A roofing contractor only showed up in Google's top 3 map pack near its office. Everywhere else, homeowners found competitors first.\n\nNow it ranks in the top 3 at 98 points on a 518-point grid, up from 29. Daily search impressions roughly tripled.\n\nWhat worked:\n- Weekly Google Business Profile updates and photos\n- Matching name, address and phone everywhere\n- Stronger service pages with real customer stories\n- Location schema and technical fixes\n\nNo tricks. Just steady work, every week. See the full case study.",
+      "cta": "LEARN_MORE",
+      "url": "https://seotrendnow.online/results/roofing-contractor-map-pack-grid/",
+      "image": "https://seotrendnow.online/gbp/gbp-2026-12-09-roofing-map-pack.jpg"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Want Google's AI Overviews to mention your business? Start with regular SEO. Google's 2026 guide says AI Overviews and AI Mode use the same ranking systems as normal Search.\n\nSo you don't need llms.txt files, AI rewrites or special schema. What helps instead:\n- Make sure Google can index your pages\n- Answer the questions customers ask before they call\n- Share first-hand details, like real jobs and real photos\n\nRead the plain-English breakdown on my site.",
+      "cta": "LEARN_MORE",
+      "url": "https://seotrendnow.online/blog/how-to-show-up-in-google-ai-overviews/",
+      "image": "https://seotrendnow.online/gbp/gbp-2026-12-16-ai-overviews.jpg"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "Moved, changed your number or tweaked your business name this year? Check your listings before 2027.\n\nGoogle and AI tools compare your name, address and phone across the web. When they don't match, they trust you less, and customers can end up at an old address.\n\nQuick year-end check:\n- Write one master version of your details\n- Copy it exactly onto every listing and profile\n- Fix duplicate or outdated listings\n\nGet the full four-step playbook on my site.",
+      "cta": "LEARN_MORE",
+      "url": "https://seotrendnow.online/blog/nap-consistency-local-seo/",
+      "image": "https://seotrendnow.online/gbp/gbp-2026-12-23-nap-check.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "New year, new plan. Want more calls from Google in 2027? Let's map it out.\n\nBook a free 30-minute SEO strategy call. We'll look at where your business shows up today and what's holding it back. You'll leave with your three biggest opportunities, whether we work together or not.\n\nI work 1:1 with clinics, law firms and home service businesses, and you'll get a reply the same day.",
+      "cta": "BOOK",
+      "url": "https://seotrendnow.online/contact/",
+      "image": "https://seotrendnow.online/gbp/gbp-2026-12-30-plan-2027.jpg"
+    }
+  ]
+}
