@@ -4,14 +4,14 @@ seoTitle: "How to Track AI Search Traffic in GA4 and Search Console"
 description: "See how much traffic ChatGPT, Perplexity and Google's AI Overviews send you. Set up GA4's AI Assistant channel, Search Console's AI report and a mention log."
 subtitle: "Where AI visits show up in your reports, where they hide, and a simple monthly routine to measure them."
 date: 2026-11-17
-updated: 2026-11-25
+updated: 2026-12-09
 category: "AI Search"
 image: ./images/how-to-track-ai-search-traffic/how-to-track-ai-search-traffic.png
 imageAlt: "GA4 traffic acquisition report with the new AI Assistant channel highlighted"
 takeaways:
   - "GA4 now groups visits from recognised AI chatbots like ChatGPT, Gemini and Claude into an AI Assistant channel, with no setup."
   - "Clicks from Google's AI Overviews and AI Mode count as Organic Search in GA4, not as AI traffic."
-  - "Search Console's Generative AI performance report shows how often your pages appear in AI Overviews and AI Mode, as impressions only."
+  - "Search Console's Generative AI performance report shows impressions, and since December 1, 2026, clicks and CTR from AI Overviews and AI Mode."
   - "GA4 undercounts AI traffic. App visits and copied links land in Direct, so add a monthly AI mention log."
 faqs:
   - q: "How do I see ChatGPT traffic in Google Analytics?"
@@ -19,7 +19,7 @@ faqs:
   - q: "Why is my ChatGPT traffic showing as Direct?"
     a: "Visits from the ChatGPT mobile app, and links people copy and paste, often arrive with no referrer. GA4 can't tell where they came from, so it files them under Direct. That's why GA4 numbers for AI traffic are a minimum, not a total."
   - q: "Can I see AI Overview clicks in Search Console?"
-    a: "Not separately. Search Console's Generative AI performance report shows impressions in AI Overviews and AI Mode, by page, country, device and date. Clicks from those features are counted in the main Performance report along with other web results, without their own filter."
+    a: "Yes. Since December 1, 2026, Search Console's Generative AI performance report shows clicks, impressions and CTR from AI Overviews and AI Mode, by page, country, device and date. It counts both features together and doesn't show queries."
   - q: "Can I track AI Overviews for a specific city or region?"
     a: "Not in Search Console. The Generative AI performance report breaks impressions down by country, but not by city or region. For city-level checks, search your main keywords from that area or use a rank tracker that records AI Overviews from a set location. Check that a tool actually tracks AI Overviews before you pay for it."
   - q: "Is AI search traffic worth tracking if it's small?"
@@ -70,7 +70,7 @@ Google's AI features don't show up as AI traffic in GA4, so you need Search Cons
 
 ![Search Console Generative AI performance report showing impressions in AI features over time, with breakdowns by pages, countries, devices and dates](./images/how-to-track-ai-search-traffic/search-console-generative-ai-report.png)
 
-The report shows how often links to your site appeared in AI Overviews and AI Mode. You can break it down by:
+The report shows how often links to your site appeared in AI Overviews and AI Mode. Since December 1, 2026, it also shows **clicks and CTR** from those features. You can break it down by:
 
 - Pages
 - Countries
@@ -79,11 +79,11 @@ The report shows how often links to your site appeared in AI Overviews and AI Mo
 
 What it doesn't show:
 
-- **Clicks.** Those stay in the main Performance report, mixed with other web results.
+- **AI Overviews vs. AI Mode.** Both are counted together.
 - **Queries or prompts.** You can see which pages appeared, but not what people asked.
 - **Cities or regions.** Country is the smallest location breakdown.
 
-Use it to answer two questions. Which of my pages does Google cite in AI features? And is that number growing? Compare the cited pages with your main Performance report to see whether they also get clicks.
+Use it to answer two questions. Which of my pages does Google cite in AI features? And is that number growing? For how to read the new click numbers, see [how to read your AI CTR in Search Console](/blog/search-console-ai-clicks/).
 
 Here's what that second question looks like in a real report. Daily impressions dropped for a few months, then started climbing again:
 

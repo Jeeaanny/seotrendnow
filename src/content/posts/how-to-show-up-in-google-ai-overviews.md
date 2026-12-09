@@ -4,7 +4,7 @@ seoTitle: "How to Show Up in Google AI Overviews and AI Mode"
 description: "Google's 2026 guide says AI Overviews and AI Mode run on core Search. Here's what helps you get cited, what Google says to skip, and what to avoid."
 subtitle: "Google published official guidance in May 2026. Here's what it means for your website, in plain English."
 date: 2026-11-17
-updated: 2026-11-25
+updated: 2026-12-09
 category: "AI Search"
 image: ./images/how-to-show-up-in-google-ai-overviews/how-to-show-up-in-google-ai-overviews.png
 imageAlt: "Google AI Overview answer with a local plumbing company cited as a source"
@@ -25,7 +25,7 @@ faqs:
   - q: "Does this help me show up in other AI search tools?"
     a: "Mostly, yes. Tools like ChatGPT and Perplexity search the web to answer many questions, so pages that rank and answer clearly help there too. They also lean on what other sites say about you, like reviews, listings and local articles."
   - q: "How do I know if my site appears in AI Overviews?"
-    a: "Use the Generative AI performance report in Google Search Console. Google launched it in June 2026, and it shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. It reports impressions only. Clicks from AI features count in the main Performance report."
+    a: "Use the Generative AI performance report in Google Search Console. Google launched it in June 2026, and it shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. Since December 1, 2026, it also shows clicks and CTR from those features."
 ---
 
 To show up in Google's AI Overviews and AI Mode, focus on strong SEO: Google confirmed that both use its regular search index and ranking systems, so a page that can't rank can't be cited. Pages that give first-hand, specific answers to the questions behind a search have the best chance of being cited.
@@ -109,7 +109,7 @@ Google added a **Generative AI performance report** to Search Console in June 20
 
 A few things to know:
 
-- It shows **impressions only**. Clicks from AI features are counted in your main Performance report.
+- Since December 1, 2026, it shows **clicks and CTR** as well as impressions. Here's [how to read your AI CTR](/blog/search-console-ai-clicks/).
 - It doesn't show the queries or prompts that triggered your appearance.
 - In Google Analytics, clicks from AI Overviews and AI Mode show up as Organic Search, not as AI traffic.
 
