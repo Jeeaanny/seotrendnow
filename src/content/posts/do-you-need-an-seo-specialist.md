@@ -75,7 +75,7 @@ Local SEO commonly costs [$500 to $3,000 a month](https://www.webfx.com/local--s
 | Monthly local SEO | Ongoing fixes, content, profile and reporting | $500 to $3,000 a month |
 | Hourly consulting | Advice on a specific problem or plan | Varies by experience |
 
-Price depends on your competition, the number of locations and how much content you need. Freelancers usually cost less than agencies. You can see [what an audit and consulting cost with me](/services/) on my Services page.
+Price depends on your competition, the number of locations and how much content you need. Freelancers usually cost less than agencies. You can see [what an SEO audit costs with me](/services/#pricing) on my Services page.
 
 ## Is SEO worth it for a small business?
 
