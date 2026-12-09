@@ -68,9 +68,15 @@ Here's the report from the dental clinic account I shared on LinkedIn. It covers
 - **Total AI impressions:** 11.6K
 - **Average AI CTR:** 1%
 
-On its own, 1% looks low. The page breakdown told a different story. The homepage brought in about half of the AI clicks at around 3% CTR, and the pricing page sat at 6 to 10% CTR. Those two pages were well above the average, so the rest of the pages, taken together, sat below 1%.
+On its own, 1% looks low. The page breakdown, which wasn't in the screenshot, shows what's pulling it down:
 
-That pricing page number got the most attention in the comments. As one commenter put it, a 6 to 10% CTR says people click when they're already close to deciding.
+- **Homepage:** brings in about half of the AI clicks, at around 3% CTR.
+- **Pricing pages:** get few impressions but the best CTR, 6 to 10%.
+- **Informational blog posts:** get plenty of impressions and almost no clicks.
+
+I can't draw a firm conclusion yet. A commenter asked whether AI Mode or AI Overviews was behind the low CTR, but the report can't split them. My hunch is that it's less about AI Mode vs. AI Overviews and more about page type. When the answer is right there in the AI response, people don't need to click.
+
+The pricing page number got the most attention in the comments. As one commenter put it, a 6 to 10% CTR says people click when they're already close to deciding.
 
 Other early checks found similar gaps. StudioHawk [looked at 30 websites](https://studiohawk.com.au/blog/google-search-console-ai-click-data) and found a median AI CTR of 1.7%. Search Engine Journal reported [a 10-site check](https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/) that found 2.7% AI CTR against 7.1% for regular web search. So 1% is low, but it isn't strange.
 
