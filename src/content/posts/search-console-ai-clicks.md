@@ -34,19 +34,23 @@ I shared a first look on LinkedIn using a real report from a dental clinic clien
 
 ## What changed in Search Console
 
-Before December, the Generative AI features report only showed **impressions**: how often links to your site appeared in AI Overviews and AI Mode. Now it shows three numbers:
+Before December 1, 2026, the Generative AI features report only showed **impressions**: how often links to your site appeared in AI Overviews and AI Mode. Now it shows clicks and CTR too. Here's what changed, and what's still missing:
+
+| What you can see | Before Dec 1, 2026 | Now |
+|---|---|---|
+| Impressions | Yes | Yes |
+| Clicks | No | **Yes** |
+| Average CTR | No | **Yes** |
+| Break down by page, country, device and date | Yes | Yes |
+| Queries (what people searched) | No | No |
+| Position (ranking data) | No | No |
+| AI Overviews and AI Mode shown separately | No | No |
+
+What the three numbers mean:
 
 - **Clicks:** how many times someone clicked through to your site from an AI feature on Google Search.
 - **Impressions:** how many times links to your site were shown in an AI feature.
 - **Average CTR:** clicks divided by impressions.
-
-You can break all three down by **page, country, device and date**.
-
-What the report still doesn't show:
-
-- **Queries.** You can see which pages got AI clicks, but not what people searched.
-- **Position.** There's no ranking data in this report.
-- **AI Overviews vs. AI Mode.** Both are counted together, with no filter to split them.
 
 Google also announced **AI query groups** and an **AI impression share** metric in Search Console Insights. Those are rolling out to some sites first, so you may not see them yet.
 
