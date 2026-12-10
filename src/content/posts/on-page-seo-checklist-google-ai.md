@@ -127,7 +127,7 @@ Schema markup is a small block of code that spells out your business facts for s
 
 This is the step that matters most for AI search. When ChatGPT, Perplexity or Google's AI Overviews describe a local business, they need facts they can trust. Schema hands them those facts in a format they can't misread.
 
-Add `LocalBusiness` schema, or a more specific type like `Plumber` or `Dentist`, to your homepage and contact page. Make sure the name, address and phone match your Google Business Profile exactly. If you need help writing it, I cover the full setup in [NAP consistency for local SEO](/blog/nap-consistency-local-seo/). Test your code with Google's [Rich Results Test](https://search.google.com/test/rich-results) before you publish.
+Add `LocalBusiness` schema, or a more specific type like `Plumber` or `Dentist`, to your homepage and contact page. Make sure the name, address and phone match your Google Business Profile exactly. If you need help writing it, my [NAP SEO guide](/blog/nap-consistency-local-seo/) has a copy-ready schema example. Test your code with Google's [Rich Results Test](https://search.google.com/test/rich-results) before you publish.
 
 > **Pro tip:** Don't add schema for things that aren't on the page. Marking up reviews or FAQs that visitors can't see breaks Google's guidelines and can cost you rich results.
 

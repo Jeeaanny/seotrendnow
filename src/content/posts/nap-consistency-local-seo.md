@@ -1,10 +1,10 @@
 ---
-title: "NAP Consistency: How Matching Business Details Help You Rank on Google and AI"
-seoTitle: "What Is NAP Consistency? How to Check and Fix It"
-description: "NAP consistency means your business name, address and phone match everywhere online. See a real example, how to check yours for free and how to fix it."
+title: "NAP SEO: How NAP Consistency Helps You Rank on Google and AI"
+seoTitle: "NAP SEO: How to Check and Fix NAP Consistency"
+description: "NAP SEO means keeping your business name, address and phone the same everywhere. See a real example, copy-ready NAP schema and how to check yours for free."
 subtitle: "A four-step playbook to make your business details match everywhere, so Google and AI stop second-guessing you."
 date: 2026-11-17
-updated: 2026-11-25
+updated: 2026-12-10
 category: "Local SEO"
 image: ./images/nap-consistency-local-seo/nap-consistency-local-seo.png
 imageAlt: "Business name, address and phone number card for local SEO"
@@ -20,6 +20,8 @@ faqs:
     a: "NAP stands for name, address and phone number. In local SEO it means the business details that appear on your website, your Google Business Profile, directories and articles. When they match everywhere, Google and AI tools trust them more, which supports your rankings in the map pack and in AI answers."
   - q: "Does NAP consistency still matter in 2026?"
     a: "Yes, though not in the way it did ten years ago. Piling up hundreds of directory listings won't move rankings much. But conflicting details on major platforms still confuse Google, send customers to old addresses, and make AI tools less confident about recommending you."
+  - q: "What is NAP schema?"
+    a: "NAP schema is LocalBusiness structured data, usually written in JSON-LD, that states your business name, address and phone in a format search engines and AI tools read directly. Add it to your contact page and each location page, copy the details exactly from your Google Business Profile, and include sameAs links to your other profiles."
   - q: "Can I use a call tracking number on my Google Business Profile?"
     a: "Yes. Google allows it. Put the tracking number as the primary phone and your main local number as an additional phone. That keeps your real number tied to the listing while you measure calls. Avoid using a different tracking number on every directory."
   - q: "What does NAP stand for in Google Business Profile (GMB) optimization?"
@@ -34,7 +36,7 @@ faqs:
     a: "Search Google for your business name, your phone number in quotes, and your old addresses. Check the big platforms one by one. Paid tools like BrightLocal and Whitespark can scan hundreds of directories, and an AI tool with web search can build a quick first table for you."
 ---
 
-**NAP consistency** means your business name, address and phone number appear exactly the same everywhere your business is listed online: your website, your Google Business Profile, directories, social media and local articles. When the details match, Google and AI tools trust them, and you show up more often in the map pack and in AI answers.
+**NAP SEO** means making your business name, address and phone number (NAP) appear exactly the same everywhere your business is listed online: your website, your Google Business Profile, directories, social media and local articles. That's called **NAP consistency**, and when the details match, Google and AI tools trust them, so you show up more often in the map pack and in AI answers.
 
 Here's a problem I see on almost every local SEO audit. The business is listed as "Bluebird Heating & Air" on Google, "Bluebird HVAC" on Yelp, and "Bluebird H&A LLC" on the BBB. The address says "Suite 3" in one place and "#3" in another. Facebook still shows the phone number they dropped three years ago.
 
@@ -130,6 +132,43 @@ Add `LocalBusiness` schema, or a specific type like `HVACBusiness`, `Dentist` or
 - A `sameAs` list with links to your Facebook, Yelp, BBB, LinkedIn and other profiles
 
 That `sameAs` list is the part most people skip. It tells machines that all those profiles belong to the same business. Think of it as a cheat sheet that connects the dots for Google and AI.
+
+### NAP schema example you can copy
+
+Here's the NAP schema for the made-up Charlotte HVAC company. Swap in your own details from your master NAP, and replace the example links with your real profile pages.
+
+```json
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "Bluebird Heating & Air",
+  "url": "https://www.example.com/",
+  "telephone": "+1-704-555-0138",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4120 Park Rd, Suite 3",
+    "addressLocality": "Charlotte",
+    "addressRegion": "NC",
+    "postalCode": "28209",
+    "addressCountry": "US"
+  },
+  "openingHours": "Mo-Fr 08:00-18:00",
+  "sameAs": [
+    "https://www.facebook.com/your-business-page",
+    "https://www.yelp.com/biz/your-business-page",
+    "https://www.bbb.org/your-business-page",
+    "https://www.linkedin.com/company/your-business-page"
+  ]
+}
+</script>
+```
+
+Three things to get right:
+
+- **The name, address and phone must match your Google Business Profile exactly.** Same suite format, same street spelling. Write the phone with your country code, like `+1` for the US, `+61` for Australia or `+65` for Singapore.
+- **Use one block per location.** Each location page gets its own schema with that location's address and phone.
+- **Only list profiles you own in `sameAs`.** Don't add directories that show old details. Fix those listings first, then add them.
 
 Test your code with Google's [Rich Results Test](https://search.google.com/test/rich-results) before you publish. If you've never added schema before, my guide on [how to add schema markup with JSON-LD](/blog/how-to-add-schema-markup-json-ld/) walks through it step by step. And make sure the same NAP also appears as plain text on the page, usually in the footer. Schema should confirm what visitors can see, not replace it.
 
