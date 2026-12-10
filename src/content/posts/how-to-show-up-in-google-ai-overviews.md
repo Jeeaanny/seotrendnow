@@ -15,7 +15,7 @@ takeaways:
   - "First-hand, specific, non-commodity content is what earns citations. Fake mentions and mass-produced pages are spam risks."
 faqs:
   - q: "How do I get my website in Google AI Overviews?"
-    a: "Make sure Google can crawl and index the page, that it's eligible for snippets, and that it answers a real question better than other pages. Google's 2026 guide says AI Overviews and AI Mode use the same index and ranking systems as regular Search, so standard SEO is the foundation. There's no separate submission or markup."
+    a: "Make sure Google can crawl and index the page, that it's eligible for snippets, and that it answers a real question better than other pages. Google's 2026 guide says both features use the same index and ranking systems as regular Search, so standard SEO is the foundation. There's no separate submission or markup."
   - q: "Do I need special schema for AI Overviews?"
     a: "No. Google's guide says there's no special structured data required for its generative AI features. Schema is still useful for rich results and helping Google understand your business, so keep using LocalBusiness, Article and other types where they fit. Just don't expect schema alone to get you into AI Overviews."
   - q: "Does llms.txt help with Google AI Overviews?"
@@ -25,7 +25,7 @@ faqs:
   - q: "Does this help me show up in other AI search tools?"
     a: "Mostly, yes. Tools like ChatGPT and Perplexity search the web to answer many questions, so pages that rank and answer clearly help there too. They also lean on what other sites say about you, like reviews, listings and local articles."
   - q: "How do I know if my site appears in AI Overviews?"
-    a: "Use the Generative AI performance report in Google Search Console. Google launched it in June 2026, and it shows how often your pages appeared in AI Overviews and AI Mode, by page, country, device and date. Since December 1, 2026, it also shows clicks and CTR from those features."
+    a: "Use the Generative AI performance report in Google Search Console. Google launched it in June 2026, and it shows how often your pages appeared in Google's AI features, by page, country, device and date. Since December 1, 2026, it also shows clicks and CTR from those features."
 ---
 
 To show up in Google's AI Overviews and AI Mode, focus on strong SEO: Google confirmed that both use its regular search index and ranking systems, so a page that can't rank can't be cited. Pages that give first-hand, specific answers to the questions behind a search have the best chance of being cited.
@@ -36,7 +36,7 @@ The guide also clears up what you can stop worrying about, and what can get you 
 
 ## AI Overviews and AI Mode use the same system as regular Search
 
-This is the most important point in Google's guide. AI Overviews and AI Mode don't have their own separate index. They pull from the same Search index and rely on the same core ranking and quality systems as the blue links.
+This is the most important point in Google's guide. Neither feature has its own separate index. They pull from the same Search index and rely on the same core ranking and quality systems as the blue links.
 
 ![Diagram showing Google's Search index feeding core ranking systems, which power blue links, AI Overviews and AI Mode](./images/how-to-show-up-in-google-ai-overviews/same-index-same-ranking.png)
 
@@ -48,7 +48,7 @@ So the first job is the same as always: make sure your important pages are crawl
 
 ## How AI features pick sources: query fan-out
 
-Google describes a process called **query fan-out**. When someone asks a question, AI Overviews and AI Mode break it into several related searches, run them, and pull the best pages for each part of the answer.
+Google describes a process called **query fan-out**. When someone asks a question, both features break it into several related searches, run them, and pull the best pages for each part of the answer.
 
 ![Query fan-out: one question about tankless water heater installs splits into five related searches](./images/how-to-show-up-in-google-ai-overviews/query-fan-out.png)
 
@@ -60,7 +60,7 @@ This is why AI features often show a wider mix of sources than the top ten resul
 
 Most of the guide's advice is familiar, but it's worth seeing it in one place:
 
-![What to do, what Google says to skip, and what to avoid for AI Overviews and AI Mode](./images/how-to-show-up-in-google-ai-overviews/do-skip-avoid.png)
+![What to do, what Google says to skip, and what to avoid for Google's AI features](./images/how-to-show-up-in-google-ai-overviews/do-skip-avoid.png)
 
 - **Let Google crawl and index the page.** No blocks in robots.txt, no stray `noindex` tags.
 - **Stay eligible for snippets.** AI features quote and summarize, so pages need to allow it.
@@ -72,7 +72,7 @@ Most of the guide's advice is familiar, but it's worth seeing it in one place:
 
 This is where the guide saves you time and money. For Google's AI features, it says you don't need:
 
-- **llms.txt files.** Google's systems don't use them for AI Overviews or AI Mode.
+- **llms.txt files.** Google's systems don't use them for either feature.
 - **Chopping content into small "chunks."** Google handles long pages with several topics without special formatting.
 - **Rewriting your content just for AI.** Google understands natural phrasing and synonyms.
 - **Special structured data for AI.** Schema still helps for rich results, but there's no AI-specific markup.
@@ -105,7 +105,7 @@ You don't need to write more. You need to write what only you can write. An AI s
 
 ## How to measure your AI Overview visibility
 
-Google added a **Generative AI performance report** to Search Console in June 2026, and it's now on every property. It shows how often your pages appeared in AI Overviews and AI Mode, broken down by page, country, device and date.
+Google added a **Generative AI performance report** to Search Console in June 2026, and it's now on every property. It shows how often your pages appeared in these features, broken down by page, country, device and date.
 
 A few things to know:
 

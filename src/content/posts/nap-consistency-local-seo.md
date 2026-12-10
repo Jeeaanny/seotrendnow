@@ -52,7 +52,7 @@ Google builds its picture of your business from many sources. Your Google Busine
 
 AI search works the same way, only more so. When someone asks ChatGPT or Perplexity for "a good HVAC company in Charlotte," the tool pulls facts from across the web. If your details conflict, the AI may skip you, mix you up with another business, or give out an old phone number. Consistent NAP is how you make sure it gets you right.
 
-**NAP in Google Business Profile optimization.** If you've heard NAP in the context of GMB or GBP optimization, it means the name, address and phone on your Google Business Profile. That profile is the version Google trusts most, so it becomes your master copy. Every other listing should match it exactly.
+**NAP in Google Business Profile optimization.** If you've heard NAP in the context of GMB or GBP optimization, it means the name, address and phone on that profile. Your profile is the version Google trusts most, so it becomes your master copy. Every other listing should match it exactly.
 
 ## NAP consistency example: what a mismatch looks like
 
@@ -78,7 +78,7 @@ Before you touch a single listing, decide exactly how your details should look. 
 Settle these details up front:
 
 - **Name:** Use your real business name, the one on your signage. Don't add keywords or cities that aren't part of the legal or trading name. Google treats keyword stuffing in names as spam.
-- **Address:** Pick one format and stick to it. "Rd" or "Road." "Suite 3" or "#3." Use the format from your Google Business Profile, since that's the version Google already trusts.
+- **Address:** Pick one format and stick to it. "Rd" or "Road." "Suite 3" or "#3." Use the format from your Google profile, since that's the version Google already trusts.
 - **Phone:** Use one local number, written the same way each time. A local area code helps more than a toll-free number for local search.
 - **Website:** Pick one version, like `https://www.yoursite.com/`, and use it everywhere.
 
@@ -115,7 +115,7 @@ When you get a mention, three things make it count for more:
 
 - **All three details.** A name alone is a weak signal. Name plus address plus phone ties the mention to your exact business and location.
 - **A link.** Ask for your business name to link to your website or, for multi-location businesses, the specific location page.
-- **The same phone number as your Google Business Profile.** This is where call tracking numbers cause trouble. If the article lists a different number, it doesn't connect as cleanly.
+- **The same phone number as your Google profile.** This is where call tracking numbers cause trouble. If the article lists a different number, it doesn't connect as cleanly.
 
 Where do these mentions come from? Sponsoring a local team or event. Answering a reporter's question on a site like Featured or Qwoted. Getting included in a local "best of" list by reaching out to the writer. Joining your chamber of commerce. Each one takes effort, which is exactly why they carry weight.
 

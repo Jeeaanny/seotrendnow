@@ -70,7 +70,7 @@ Google's AI features don't show up as AI traffic in GA4, so you need Search Cons
 
 ![Search Console Generative AI performance report showing impressions in AI features over time, with breakdowns by pages, countries, devices and dates](./images/how-to-track-ai-search-traffic/search-console-generative-ai-report.png)
 
-The report shows how often links to your site appeared in AI Overviews and AI Mode. Since December 1, 2026, it also shows **clicks and CTR** from those features. You can break it down by:
+The report shows how often links to your site appeared in either feature. Since December 1, 2026, it also shows **clicks and CTR** from those features. You can break it down by:
 
 - Pages
 - Countries
@@ -83,11 +83,11 @@ What it doesn't show:
 - **Queries or prompts.** You can see which pages appeared, but not what people asked.
 - **Cities or regions.** Country is the smallest location breakdown.
 
-Use it to answer two questions. Which of my pages does Google cite in AI features? And is that number growing? For how to read the new click numbers, see [how to read your AI CTR in Search Console](/blog/search-console-ai-clicks/).
+Use it to answer two questions. Which of my pages does Google cite in AI features? And is that number growing? For how to read the new click numbers, see [how to read your CTR from AI features in Search Console](/blog/search-console-ai-clicks/).
 
 Here's what that second question looks like in a real report. Daily impressions dropped for a few months, then started climbing again:
 
-![Search Console Generative AI performance report showing 13.1K total impressions in AI Overviews and AI Mode, with daily impressions trending up again](./images/how-to-track-ai-search-traffic/search-console-generative-ai-impressions-trend.webp "Generative AI impressions trend in Google Search Console")
+![Search Console Generative AI performance report showing 13.1K total impressions in Google's AI features, with daily impressions trending up again](./images/how-to-track-ai-search-traffic/search-console-generative-ai-impressions-trend.webp "Generative AI impressions trend in Google Search Console")
 
 Look at the trend over weeks, not single days. Daily numbers jump around, and one spike doesn't mean much on its own.
 

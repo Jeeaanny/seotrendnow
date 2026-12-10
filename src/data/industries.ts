@@ -40,11 +40,11 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     menuLabel: 'Dental & Clinic SEO',
     name: 'Dental and Clinic SEO',
     serviceType: 'Dental SEO',
-    title: 'Dental SEO: SEO for Dentists and Clinics | SEOTrendNow',
+    title: 'Dental SEO for Dentists and Clinics | SEOTrendNow',
     description: 'Get more booked appointments from Google. Rank in the map pack, show up in AI answers and work directly with a dental SEO specialist.',
     h1: 'Dental and Clinic SEO That Brings In New Patients',
     intro: 'Dental and clinic SEO gets your practice found when patients search for treatments near them, on Google Maps, in search results and in AI answers. I help practices rank for the treatments they want more of, then turn those searches into booked appointments.',
-    painHeading: "What's keeping your chairs empty, and how SEO fixes it.",
+    painHeading: "What's keeping your chairs empty, and how to fix it.",
     pains: [
       {
         pain: 'We need more new patients.',
@@ -100,7 +100,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { q: 'How much does dental SEO cost?', a: 'It depends on how many locations you have, how competitive your area is and what you already have in place. You get a clear quote after a free strategy call.' },
       { q: 'How long does dental SEO take?', a: "There's no fixed timeline, so I don't promise one. It depends on your area, your competitors and where your site starts today. After the audit, you get a clear plan and monthly reports, so you can see what's moving." },
       { q: 'Can you work within healthcare advertising rules?', a: "Yes. I've worked with clinics under strict advertising rules. I keep content factual, check testimonials and claims against your local rules first, and you approve every page." },
-      { q: 'Do you work with medical clinics, not just dentists?', a: "Yes. I've done SEO for chiropractic, physio, aesthetic and TCM clinics, and the same approach works for them." },
+      { q: 'Do you work with medical clinics, not just dentists?', a: "Yes. I've worked with chiropractic, physio, aesthetic and TCM clinics, and the same approach works for them." },
     ],
     ctaHeading: 'Want patients to find you first?',
   },
@@ -114,7 +114,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     h1: 'Home Services SEO for Roofers, HVAC and Plumbing Companies',
     intro: 'Home services SEO puts your business at the top of Google Maps and search results when homeowners need a contractor now. I help roofers, HVAC, plumbing and other home service companies rank across their whole service area and turn those searches into booked jobs.',
     heroImage: { key: 'hvac', alt: 'HVAC technician testing an outdoor air conditioning unit with a multimeter outside a home' },
-    painHeading: 'What keeps your phone quiet, and how SEO fixes it.',
+    painHeading: 'What keeps your phone quiet, and how to fix it.',
     pains: [
       {
         pain: "The phone doesn't ring enough between jobs.",
@@ -190,7 +190,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       { q: 'How much does home services SEO cost?', a: 'It depends on how many services and towns you cover, how competitive your market is and what you already have in place. You get a clear quote after a free strategy call.' },
       { q: 'How long does home services SEO take?', a: "There's no fixed timeline, so I don't promise one. It depends on your services, how many towns you cover and how strong your competitors are. After the audit, you get a clear plan and monthly reports, so you can see what's moving." },
       { q: 'Can I rank on Google Maps without a shop address?', a: 'Yes. Service-area businesses can hide their address on Google Business Profile and still rank. Results depend on your service area and your competitors.' },
-      { q: 'Which home service businesses do you work with?', a: 'HVAC, plumbing, roofing, electrical, garage door, pest control, landscaping, house cleaning and junk removal companies, plus remodelers and kitchen and bath companies. I also offer SEO for solar installers.' },
+      { q: 'Which home service businesses do you work with?', a: 'HVAC, plumbing, roofing, electrical, garage door, pest control, landscaping, house cleaning and junk removal companies, plus remodelers and kitchen and bath companies. I also work with solar installers.' },
     ],
     ctaHeading: 'Want homeowners to call you first?',
   },
@@ -203,7 +203,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     description: 'Law firm SEO that brings in signed cases. Rank for your practice areas, win the map pack and get named in Google AI Overviews.',
     h1: 'Law Firm SEO That Brings In Signed Cases',
     intro: 'Law firm SEO gets your firm found when people search for a lawyer after an accident, an arrest or a family crisis. I help personal injury, family and boutique firms rank for the case types they want, show up in AI answers and turn those searches into consultations.',
-    painHeading: 'What keeps cases going elsewhere, and how SEO fixes it.',
+    painHeading: 'What keeps cases going elsewhere, and how to fix it.',
     pains: [
       {
         pain: 'We need more signed cases, not just website traffic.',

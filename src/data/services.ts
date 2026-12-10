@@ -29,7 +29,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'Local SEO Services and Google Business Profile Optimization',
     title: 'Local SEO Services & Google Business Profile Optimization',
     description: 'Local SEO and Google Business Profile optimization for clinics, law firms and service businesses: map-pack rankings, citations, reviews and location pages.',
-    intro: 'Local SEO services for clinics, law firms and service businesses. Show up in the map pack in every suburb and neighbourhood you serve, and turn profile views into calls, direction requests and bookings.',
+    intro: 'Show up in the map pack in every suburb and neighbourhood you serve, and turn profile views into calls, direction requests and bookings. Built for clinics, law firms and service businesses.',
     icon: 'pin',
     caseTags: ['Local SEO'],
     bestFor: [
@@ -52,7 +52,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'Local rank-grid tracking', text: 'Monthly map-pack grid scans so you can see exactly where you rank, street by street.' },
     ],
     deliverables: [
-      'Local SEO audit with a fix list ranked by impact',
+      'Audit of your profile and listings, with a fix list ranked by impact',
       'Before-and-after map-pack grid reports',
       'Citation tracker you keep forever',
       'Monthly report on calls, direction requests and website clicks',
@@ -78,7 +78,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'Technical SEO Services: Audits, Fixes and Schema Markup',
     title: 'Technical SEO Services: Audits, Fixes & Schema | SEOTrendNow',
     description: 'Technical SEO audits and fixes for crawl, indexing, Core Web Vitals and site migrations, plus LocalBusiness, medical and legal schema markup.',
-    intro: 'Technical SEO audits and fixes for clinics, law firms and local businesses. Fix the problems that stop Google from crawling, indexing and trusting your site, then add structured data so search engines and AI tools understand who you are.',
+    intro: 'Fix the problems that stop Google from crawling, indexing and trusting your site, then add structured data so search engines and AI tools understand who you are. Built for clinics, law firms and local businesses.',
     icon: 'code',
     caseTags: ['Technical SEO'],
     bestFor: [
@@ -127,7 +127,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'SEO Content Strategy and Keyword Research Services',
     title: 'SEO Content Strategy & Keyword Research Services',
     description: 'Keyword research, keyword mapping, cannibalization audits, topic clusters and content calendars that turn blog and service pages into booked enquiries.',
-    intro: 'SEO content strategy and keyword research for clinics, law firms and local businesses. Give every page one clear job, stop your own pages from competing, and publish content that answers what your patients and clients actually search.',
+    intro: 'Give every page one clear job, stop your own pages from competing, and publish content that answers what your patients and clients actually search. Built for clinics, law firms and local businesses.',
     icon: 'grid',
     caseTags: ['Content'],
     bestFor: [
@@ -176,7 +176,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'AI Search Optimization (GEO) for ChatGPT, Gemini, Claude and AI Overviews',
     title: 'AI Search Optimization (GEO) Services | SEOTrendNow',
     description: 'AI search optimization (GEO) to get your business cited in ChatGPT, Gemini, Claude, Perplexity and Google AI Overviews through entity, schema and content work.',
-    intro: 'AI SEO and LLM optimization for local businesses. Get your business named when people ask ChatGPT, Gemini, Claude, Perplexity, Grok, Copilot or Google’s AI Overviews who to call.',
+    intro: 'Get your business named when people ask ChatGPT, Gemini, Claude, Perplexity, Grok, Copilot or Google’s AI Overviews who to call.',
     icon: 'spark',
     caseTags: ['AI Search'],
     bestFor: [
@@ -192,9 +192,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     included: [
       { title: 'AI visibility audit across four tools', text: 'Test the questions your clients ask in ChatGPT, Perplexity, Gemini and AI Overviews and record who gets cited.' },
-      { title: 'Entity and directory clean-up', text: 'Fix the outdated names, addresses and listings that confuse AI tools about who you are.' },
+      { title: 'Entity and directory clean-up', text: 'Fix the outdated names, addresses and listings that confuse these tools about who you are.' },
       { title: 'llms.txt setup', text: 'A plain-language summary of your business and key pages for AI assistants to read.' },
-      { title: 'Answer-ready FAQ content', text: 'Clear, direct answers on your site that AI tools can quote and link to.' },
+      { title: 'Answer-ready FAQ content', text: 'Clear, direct answers on your site that chatbots and AI Overviews can quote and link to.' },
       { title: 'Organization and entity schema', text: 'Structured data that ties your business, people, services and locations together.' },
       { title: 'Monthly AI citation tracking', text: 'Re-run the same questions each month to see where you are mentioned and what changed.' },
     ],
@@ -206,13 +206,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     process: [
       { title: 'Benchmark', text: 'Ask the tools what your clients ask and record every answer and source.' },
-      { title: 'Clean up the entity', text: 'Make your business details consistent everywhere AI tools look.' },
+      { title: 'Clean up the entity', text: 'Make your business details consistent everywhere these tools look.' },
       { title: 'Publish answers', text: 'Add the content, schema and llms.txt that make your site easy to cite.' },
       { title: 'Track', text: 'Re-test monthly and adjust based on which sources the tools trust.' },
     ],
     faqs: [
       { q: 'What is GEO?', a: 'Generative engine optimization: making your business easy for AI tools like ChatGPT, Perplexity and Gemini to understand, trust and recommend.' },
-      { q: 'Can you guarantee my business appears in ChatGPT?', a: 'No one can control what AI tools say. I build the signals they rely on and track the results month by month so you can see progress.' },
+      { q: 'Can you guarantee my business appears in ChatGPT?', a: 'No one can control what these tools say. I build the signals they rely on and track the results month by month so you can see progress.' },
       { q: 'Is GEO different from SEO?', a: 'It builds on SEO. Strong rankings, clean listings and clear content still matter, with extra focus on entity consistency, structured data and quotable answers.' },
       { q: 'How do you measure AI visibility?', a: 'I re-run a fixed set of real client questions in each tool every month and record whether, where and how your business is mentioned.' },
     ],
