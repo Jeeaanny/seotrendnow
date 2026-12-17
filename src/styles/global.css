@@ -117,3 +117,20 @@ a:hover { color: var(--blue-dark); }
 .prose pre { padding: 20px 22px; border-radius: 14px; overflow-x: auto; font-size: 15px; line-height: 1.6; }
 .prose pre code { background: none; padding: 0; border-radius: 0; font-size: inherit; }
 @media (max-width: 820px) { .prose h2 { font-size: 24px; } }
+
+/* Homepage problem section: heading beside a divided list (not a card grid) */
+.pain { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: start; }
+.pain-head { position: sticky; top: 110px; }
+.pain-list { display: flex; flex-direction: column; }
+.pain-item { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 20px; padding: 28px 0; border-top: 1px solid var(--line); }
+.pain-item:last-child { border-bottom: 1px solid var(--line); }
+.pain-item h3 { margin: 0 0 8px; }
+@media (max-width: 860px) { .pain { grid-template-columns: 1fr; gap: 28px; } .pain-head { position: static; } }
+
+/* Heading highlight: a crisp solid underline instead of a see-through bar */
+.hl { text-decoration: underline; text-decoration-color: #FFCA00; text-decoration-thickness: 0.09em; text-underline-offset: 0.14em; text-decoration-skip-ink: none; }
+/* Browser surfaces in brand colors */
+::selection { background: #FFCA00; color: #0B2A6F; }
+h1, h2, h3, .h1, .h2, .h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+a { text-underline-offset: 3px; }

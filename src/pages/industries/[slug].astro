@@ -76,7 +76,7 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 <dt class="rs">Result</dt><dd>{p.result}</dd>
 <dt class="wy">Why</dt><dd class="wy-t">{p.why}</dd>
 </dl>
-{p.proof && <a class="badge" href={`/results/${p.proof.caseId}/`}>Proof: {p.proof.label} →</a>}
+{p.proof && <a class="badge" href={`/results/${p.proof.caseId}/`}>Proof: {p.proof.label}</a>}
 </article>
 ))}
 </div>
@@ -109,7 +109,7 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 <a href={`/results/${d.extra.stat.caseId}/`} style="flex: 1 1 280px; min-width: 0; text-decoration: none; background: #F0F2FF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 52px; line-height: 1; color: #3354FF">{d.extra.stat.value}</span>
 <span style="color: #0B2A6F; font-weight: 600">{d.extra.stat.label}</span>
-<span style="font-weight: 700; color: #3354FF; font-size: 15px">Read the case study →</span>
+<span style="font-weight: 700; color: #3354FF; font-size: 15px">Read the case study</span>
 </a>
 </div>
 </section>
@@ -119,14 +119,14 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 <div class="wrap" style="display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
 <h2 class="h2" style="color: #FFFFFF">{d.proofHeading}</h2>
-<a href="/results/" style="font-weight: 700; color: #FFCA00; text-decoration: none">All case studies →</a>
+<a href="/results/" style="font-weight: 700; color: #FFCA00; text-decoration: none">All case studies</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
 {d.proof.map((s, i) => (
 <a href={`/results/${s.caseId}/`} style="text-decoration: none; background: rgba(255,255,255,0.06); border: 1px solid #334969; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; color: #FFCA00">{s.value}</span>
 <span style="color: #CBD1D9; font-size: 16px">{s.label}</span>
-{(i === 0 || d.proof[i - 1].caseId !== s.caseId) && <span style="color: #FFFFFF; font-weight: 700; font-size: 15px; margin-top: auto">Read the case study →</span>}
+{(i === 0 || d.proof[i - 1].caseId !== s.caseId) && <span style="color: #FFFFFF; font-weight: 700; font-size: 15px; margin-top: auto">Read the case study</span>}
 </a>
 ))}
 </div>
@@ -135,7 +135,7 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 
 <section class="sec" style="background: #FFFFFF">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 36px">
-<h2 class="h2" style="color: #0B2A6F">How we work.</h2>
+<h2 class="h2" style="color: #0B2A6F">How we work</h2>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 24px">
 {d.process.map((p, i) => (
 <li style={`display: flex; flex-direction: column; gap: 10px; border-top: 4px solid ${i === d.process.length - 1 ? '#FFCA00' : '#3354FF'}; padding-top: 20px`}>
@@ -150,20 +150,20 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 
 <section class="sec" style="background: #F9FAFF">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 28px">
-<h2 class="h2" style="color: #0B2A6F">Services included.</h2>
+<h2 class="h2" style="color: #0B2A6F">Services included</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
 {SERVICES.map((s) => (
-<a href={`/services/${s.slug}/`} style="text-decoration: none; background: #FFFFFF; border: 1px solid #DDE1FF; border-radius: 18px; padding: 22px; color: #0B2A6F; font-weight: 700">{s.label} →</a>
+<a href={`/services/${s.slug}/`} style="text-decoration: none; background: #FFFFFF; border: 1px solid #DDE1FF; border-radius: 18px; padding: 22px; color: #0B2A6F; font-weight: 700">{s.label}</a>
 ))}
 </div>
-<a href="/services/#pricing" style="font-weight: 700; text-decoration: none">See packages and starting prices on the Services page →</a>
+<a href="/services/#pricing" style="font-weight: 700; text-decoration: none">See packages and starting prices on the Services page</a>
 </div>
 </section>
 
 <section class="sec" style="background: #FFFFFF">
 <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2 class="h2" style="color: #0B2A6F">Common questions.</h2>
+<h2 class="h2" style="color: #0B2A6F">Common questions</h2>
 </div>
 <div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
 {d.faqs.map((f) => <div class="q"><h3>{f.q}</h3><p>{f.a}</p></div>)}
@@ -182,7 +182,7 @@ const extraCss = `.q{background:#FFFFFF;border:1px solid #DDE1FF;border-radius:1
 {others.map((o) => (
 <a href={`/industries/${o.slug}/`} style="text-decoration: none; background: #FFFFFF; border: 1px solid #DDE1FF; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
 <span style="font-size: 13px; font-weight: 700; color: #3354FF; text-transform: uppercase; letter-spacing: .04em">Other industries</span>
-<span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.3; color: #0B2A6F">{o.name} →</span>
+<span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 18px; line-height: 1.3; color: #0B2A6F">{o.name}</span>
 </a>
 ))}
 </div>

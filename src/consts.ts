@@ -16,7 +16,7 @@ export const SITE = {
   domain: 'https://seotrendnow.online',
   owner: 'Jean Jumamoy',
   role: 'SEO Strategist',
-  tagline: 'SEO strategist for clinics, law firms and local service businesses.',
+  tagline: 'SEO strategist for home service businesses, clinics and law firms.',
   description:
     'SEOTrendNow is Jean Jumamoy, an SEO strategist helping clinics, law firms and local service businesses rank on Google, win the map pack and show up in AI answers.',
   location: 'Philippines',

@@ -27,7 +27,7 @@ const chevron = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 
               {INDUSTRIES.map((s) => (
                 <a role="menuitem" class:list={{ on: path === `/industries/${s.slug}/` }} href={`/industries/${s.slug}/`}>{s.label}</a>
               ))}
-              <a role="menuitem" class="menu-all" href="/services/">All services →</a>
+              <a role="menuitem" class="menu-all" href="/services/">All services</a>
             </div>
           </div>
         ) : (

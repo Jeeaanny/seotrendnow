@@ -107,7 +107,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       'A re-crawl to confirm everything is resolved',
     ],
     process: [
-      { title: 'Crawl and diagnose', text: 'Crawl the site, pull Search Console data and find the issues that actually cost traffic.' },
+      { title: 'Crawl and diagnose', text: 'Crawl the site, pull Search Console data and find the issues that cost you traffic.' },
       { title: 'Prioritize', text: 'Rank every issue by impact and effort so the biggest wins happen first.' },
       { title: 'Fix', text: 'I make the changes or hand your developer clear tickets with the exact fix.' },
       { title: 'Verify', text: 'Re-crawl, request indexing and monitor Search Console until the fixes stick.' },
@@ -127,7 +127,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'SEO Content Strategy and Keyword Research Services',
     title: 'SEO Content Strategy & Keyword Research Services',
     description: 'Keyword research, keyword mapping, cannibalization audits, topic clusters and content calendars that turn blog and service pages into booked enquiries.',
-    intro: 'Give every page one clear job, stop your own pages from competing, and publish content that answers what your patients and clients actually search. Built for clinics, law firms and local businesses.',
+    intro: 'Give every page one clear job, stop your own pages from competing, and publish content that answers what your customers search for. Built for home service businesses, clinics and other local businesses.',
     icon: 'grid',
     caseTags: ['Content'],
     bestFor: [

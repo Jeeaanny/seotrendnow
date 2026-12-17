@@ -44,7 +44,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     description: 'Get more booked appointments from Google. Rank in the map pack, show up in AI answers and work directly with a dental SEO specialist.',
     h1: 'Dental and Clinic SEO That Brings In New Patients',
     intro: 'Dental and clinic SEO gets your practice found when patients search for treatments near them, on Google Maps, in search results and in AI answers. I help practices rank for the treatments they want more of, then turn those searches into booked appointments.',
-    painHeading: "What's keeping your chairs empty, and how to fix it.",
+    painHeading: "What's keeping your chairs empty, and how to fix it",
     pains: [
       {
         pain: 'We need more new patients.',
@@ -84,7 +84,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         why: 'Rankings mean nothing if the phone stays quiet.',
       },
     ],
-    proofHeading: 'What this looks like for a real clinic.',
+    proofHeading: 'What this looks like for a clinic',
     proof: [
       { value: '#1', label: 'ChatGPT named a dental clinic I work with first for its core service, with its price and rating in the answer', caseId: 'dental-clinic-chatgpt-number-one' },
       { value: '2.2K → 4.3K', label: 'estimated monthly organic visits in one month, nearly double (Semrush)', caseId: 'dental-clinic-chatgpt-number-one' },
@@ -114,7 +114,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     h1: 'Home Services SEO for Roofers, HVAC and Plumbing Companies',
     intro: 'Home services SEO puts your business at the top of Google Maps and search results when homeowners need a contractor now. I help roofers, HVAC, plumbing and other home service companies rank across their whole service area and turn those searches into booked jobs.',
     heroImage: { key: 'hvac', alt: 'HVAC technician testing an outdoor air conditioning unit with a multimeter outside a home' },
-    painHeading: 'What keeps your phone quiet, and how to fix it.',
+    painHeading: 'What keeps your phone quiet, and how to fix it',
     pains: [
       {
         pain: "The phone doesn't ring enough between jobs.",
@@ -157,7 +157,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
     ],
     gallery: {
-      heading: 'Built for the trades.',
+      heading: 'Built for the trades',
       items: [
         { key: 'electrician', label: 'Electricians', alt: 'Electrician in a hard hat and safety glasses working on an electrical box' },
         { key: 'plumber', label: 'Plumbers', alt: 'Plumber installing a toilet flush plate on a tiled bathroom wall' },
@@ -166,14 +166,14 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       ],
     },
     extra: {
-      heading: 'SEO for junk removal companies.',
+      heading: 'SEO for junk removal companies',
       text: [
         "Junk removal is a crowded market on Google. National franchises run big ad budgets, and most local operators fight over the same handful of searches.",
         "The fastest win is usually your Google Business Profile. For one junk removal company, I fixed four gaps in its website and profile. Searches that found the business jumped in the first 30 days, and growth kept building for nine months.",
       ],
       stat: { value: '+75%', label: 'searches that found a junk removal company in its first 30 days', caseId: 'junk-removal-google-business-profile' },
     },
-    proofHeading: 'What this looks like for real contractors.',
+    proofHeading: 'What this looks like for contractors',
     proof: [
       { value: '29 → 98', label: 'top-3 map pack grid points for a roofing contractor, out of 518', caseId: 'roofing-contractor-map-pack-grid' },
       { value: '+75%', label: 'searches that found a junk removal company in its first 30 days', caseId: 'junk-removal-google-business-profile' },
@@ -203,7 +203,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     description: 'Law firm SEO that brings in signed cases. Rank for your practice areas, win the map pack and get named in Google AI Overviews.',
     h1: 'Law Firm SEO That Brings In Signed Cases',
     intro: 'Law firm SEO gets your firm found when people search for a lawyer after an accident, an arrest or a family crisis. I help personal injury, family and boutique firms rank for the case types they want, show up in AI answers and turn those searches into consultations.',
-    painHeading: 'What keeps cases going elsewhere, and how to fix it.',
+    painHeading: 'What keeps cases going elsewhere, and how to fix it',
     pains: [
       {
         pain: 'We need more signed cases, not just website traffic.',
@@ -245,7 +245,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         why: 'Google holds legal and health pages to a higher standard, because bad advice can hurt people.',
       },
     ],
-    proofHeading: 'What this looks like for a real firm.',
+    proofHeading: 'What this looks like for a law firm',
     proof: [
       { value: '1st', label: "a US law firm named first in Google's AI Overview, with its own page as the lead source", caseId: 'law-firm-ai-overview' },
       { value: 'Top 3', label: 'in the map pack, next to a national brand with 1.3K reviews', caseId: 'law-firm-ai-overview' },
