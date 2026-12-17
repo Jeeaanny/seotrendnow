@@ -4,6 +4,9 @@
 //    only ever sees one version of each URL.
 // 2. Answers "410 Gone" for old pre-launch sample posts that were deleted on purpose,
 //    so Google drops them from its index faster than with a plain 404.
+// 3. Never lets a browser or the CDN keep a "not found" answer. Files in /_astro/ are
+//    cached for a year, so a 404 caught during a deploy would otherwise stick around
+//    and leave the page without its styles.
 // Everything else is served straight from the built site in dist/.
 const GONE = new Set([
   '/blog/google-business-profile-posts-that-get-clicks/',
@@ -31,6 +34,12 @@ export default {
       headers.set('X-Robots-Tag', 'noindex');
       return new Response(notFound.body, { status: 410, statusText: 'Gone', headers });
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    if (res.status === 404) {
+      const headers = new Headers(res.headers);
+      headers.set('Cache-Control', 'no-store');
+      return new Response(res.body, { status: 404, statusText: 'Not Found', headers });
+    }
+    return res;
   },
 };
