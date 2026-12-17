@@ -67,17 +67,17 @@ const pageCss = ".h1{font-family:Archivo,system-ui,sans-serif;font-weight:800;fo
 ---
 <BaseLayout title={"SEO FAQ: Pricing, Timelines & How I Work | SEOTrendNow"} description={"Answers to the questions clients ask before booking: how the strategy call works, timelines, reporting, AI search and working with a solo SEO strategist."} schema={[{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]} breadcrumb={[{ name: 'FAQ', url: '/faq/' }]}>
 <Fragment slot="head"><style is:inline set:html={pageCss}></style></Fragment>
-<section style="background: #0B2A6F; color: #FFFFFF">
+<section class="band" style="color: #FFFFFF">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 18px; padding-top: 80px; padding-bottom: 72px; max-width: 900px; align-items: center; text-align: center">
 
-<h1 class="h1" style="color: #FFFFFF">SEO FAQs: Pricing, Timelines and How I Work</h1>
+<h1 class="h1" style="color: #FFFFFF">SEO FAQs: Pricing, Timelines and How <span class="acc">I Work</span></h1>
 <p style="margin: 0; font-size: 19px; color: #CBD1D9; max-width: 600px">Answers to the questions business owners ask before hiring an SEO consultant: how I work, what it costs, how long SEO takes and what you can expect. Can't find your question? Ask me directly.</p>
 </div>
 </section>
 
-<section style="background: #F9FAFF">
+<section style="background: #F8F7F3">
 <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; padding-top: 72px; padding-bottom: 88px">
-<nav class="side" aria-label="FAQ topics" style="flex: 0 1 260px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE1FF; border-radius: 20px; padding: 12px; display: flex; flex-direction: column; gap: 2px">
+<nav class="side soft" aria-label="FAQ topics" style="flex: 0 1 260px; min-width: 0; background: #FFFFFF; border-radius: 26px; padding: 12px; display: flex; flex-direction: column; gap: 2px">
 <a class="on" href="#start">Getting started</a>
 <a href="#pricing">Pricing &amp; contracts</a>
 <a href="#results">Results &amp; reporting</a>
@@ -88,7 +88,7 @@ const pageCss = ".h1{font-family:Archivo,system-ui,sans-serif;font-weight:800;fo
 <div style="flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 56px">
 
 <div id="start" style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="h2" style="color: #0B2A6F">Getting started</h2>
+<h2 class="h2" style="color: #0B2A6F">Getting <span class="acc">started</span></h2>
 <div class="q"><h3>What happens on the free strategy call?</h3><p>We spend 30 minutes on your goals, your market and what you've tried so far. I'll take a quick look at your site and Google Business Profile beforehand and share the biggest opportunities I see.</p></div>
 <div class="q"><h3>Which industries do you work with?</h3><p>Mostly healthcare and clinics, dental, legal, wellness, home services and home builders: businesses that depend on local and high-intent searches.</p></div>
 <div class="q"><h3>Do you work with businesses outside the Philippines?</h3><p>Yes. And you'll get a reply the same day.</p></div>
@@ -96,41 +96,41 @@ const pageCss = ".h1{font-family:Archivo,system-ui,sans-serif;font-weight:800;fo
 </div>
 
 <div id="pricing" style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="h2" style="color: #0B2A6F">Pricing &amp; contracts</h2>
+<h2 class="h2" style="color: #0B2A6F">Pricing &amp; <span class="acc">contracts</span></h2>
 <div class="q"><h3>How much does SEO cost?</h3><p>It depends on what your business needs and what matters most to you right now. A single location fixing its Google Business Profile needs a different plan from a multi-location clinic competing in a crowded market. After a free strategy call, I'll recommend the plan that fits your goals and give you a clear quote, so you know the cost before any work starts.</p></div>
 <div class="q"><h3>Is there a long-term contract?</h3><p>No long-term contract is required. You can work with me on a month-to-month basis, or commit to a fixed 6-month or 12-month term. Fixed terms give the strategy more time to build momentum before you judge the results. Month-to-month plans need 30 days' written notice to cancel.</p></div>
 <div class="q"><h3>How do I pay?</h3><p>Invoices are in USD and can be paid via Wise or PayPal.</p></div>
 </div>
 
 <div id="results" style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="h2" style="color: #0B2A6F">Results &amp; reporting</h2>
+<h2 class="h2" style="color: #0B2A6F">Results &amp; <span class="acc">reporting</span></h2>
 <div class="q"><h3>How long until I see results?</h3><p>Results depend on your market, your competitors and where your site starts, so I don't promise a timeline. After our first call, you get a realistic plan for your market and monthly reports that show what's moving.</p></div>
 <div class="q"><h3>Do you guarantee page-one rankings?</h3><p>No. Nobody controls Google, and anyone who guarantees rankings is guessing. I commit to the work, to clear priorities and to monthly reports that show what's moving and what isn't.</p></div>
 <div class="q"><h3>How do you report progress?</h3><p>A plain-English monthly report built from Search Console, GA4 and your Google Business Profile, focused on calls, forms and bookings, plus a call to plan the next month.</p></div>
 </div>
 
 <div id="ai" style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="h2" style="color: #0B2A6F">AI search</h2>
+<h2 class="h2" style="color: #0B2A6F">AI <span class="acc">search</span></h2>
 <div class="q"><h3>Can you get my business mentioned in ChatGPT and AI Overviews?</h3><p>I can't control what AI tools say, but I can build the signals they rely on: a consistent business entity, clean listings, structured data and clear answers on your site.</p></div>
 <div class="q"><h3>What is GEO?</h3><p>Generative Engine Optimisation: making your business easy for AI tools like ChatGPT, Perplexity and Gemini to understand, trust and recommend.</p></div>
 </div>
 
 <div id="together" style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="h2" style="color: #0B2A6F">Working together</h2>
+<h2 class="h2" style="color: #0B2A6F">Working <span class="acc">together</span></h2>
 <div class="q"><h3>Who will I work with day to day?</h3><p>Me. I'm the strategist on your call and the one doing the work.</p></div>
 <div class="q"><h3>What time zone do you work in?</h3><p>I'm based in the Philippines, and you'll get a reply the same day.</p></div>
 <div class="q"><h3>Can you work with my web developer or writers?</h3><p>Yes. I can hand over developer-ready tickets and writer briefs, or make the changes myself.</p></div>
 </div>
 
-<div style="background: #0B2A6F; color: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<div style="background: linear-gradient(135deg, #0B2A6F 0%, #1C3FB8 100%); color: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 6px; max-width: 460px">
 <p class="eyebrow" style="color: #FFCA00">Still wondering?</p>
 <p style="margin: 0; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.25">Ask me anything on a free 30-minute call.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="pill" href="https://calendly.com/seotrendnow/30min" target="_blank" rel="noopener" style="background: #3354FF; color: #FFFFFF">Book a Call</a>
-<a class="pill" href="https://wa.me/639919311502" target="_blank" rel="noopener noreferrer" style="background: transparent; color: #FFFFFF; border: 2px solid rgba(255,255,255,0.4)">WhatsApp Me</a>
-<a class="pill" href="mailto:seotrendnow@gmail.com" style="background: transparent; color: #FFFFFF; border: 2px solid rgba(255,255,255,0.4)">Email Me</a>
+<a class="pill" href="https://calendly.com/seotrendnow/30min" target="_blank" rel="noopener" style="background: #0B2A6F; color: #FFFFFF">Book a Call</a>
+<a class="pill" href="https://wa.me/639919311502" target="_blank" rel="noopener noreferrer" style="background: #FFFFFF; color: #0B2A6F; box-shadow: 0 8px 24px rgba(11, 42, 111, .10)">WhatsApp Me</a>
+<a class="pill" href="mailto:seotrendnow@gmail.com" style="background: #FFFFFF; color: #0B2A6F; box-shadow: 0 8px 24px rgba(11, 42, 111, .10)">Email Me</a>
 </div>
 </div>
 

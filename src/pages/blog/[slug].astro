@@ -1,4 +1,5 @@
 ---
+import { accentSplit } from '../../lib/accent';
 // One page per blog post, built from src/content/posts/<slug>.md
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCover from '../../components/PostCover.astro';
@@ -41,11 +42,11 @@ const extraCss = `.toc a{color:#1F2233;text-decoration:none;font-size:15px}.toc 
   publishedTime={d.date.toISOString()} modifiedTime={(d.updated ?? d.date).toISOString()}>
 <Fragment slot="head"><style is:inline set:html={postCss + extraCss}></style></Fragment>
 
-<section style="background: #F9FAFF">
+<section style="background: #F8F7F3">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 20px; padding-top: 40px; padding-bottom: 48px; max-width: 960px">
 <nav aria-label="Breadcrumb" style="font-size: 14px"><a href="/" style="color: #1F2233; text-decoration: none">Home</a> <span aria-hidden="true">›</span> <a href="/blog/" style="color: #1F2233; text-decoration: none">Blog</a> <span aria-hidden="true">›</span> <span style="color: #0B2A6F; font-weight: 600">{d.category}</span></nav>
 <span class="cat">{d.category}</span>
-<h1 class="h1" style="color: #0B2A6F">{d.title}</h1>
+<h1 class="h1" style="color: #0B2A6F">{accentSplit(d.title).head} <span class="acc">{accentSplit(d.title).tail}</span></h1>
 {d.subtitle && <p style="margin: 0; font-size: 20px">{d.subtitle}</p>}
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding-top: 6px">
 <span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 50%; background: #DDE1FF; display: inline-flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#334969" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-7 8-7s8 3 8 7"></path></svg></span>
@@ -61,7 +62,7 @@ const extraCss = `.toc a{color:#1F2233;text-decoration:none;font-size:15px}.toc 
 <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; padding-top: 56px; padding-bottom: 80px">
 <article style="flex: 1 1 640px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 24px">
 {d.takeaways.length > 0 && (
-<div style="background: #F0F2FF; border-radius: 20px; padding: 28px 32px; display: flex; flex-direction: column; gap: 10px">
+<div class="soft" style="background: #F0F2FF; border-radius: 26px; padding: 28px 32px; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 20px; color: #0B2A6F">Key takeaways</p>
 <ul style="margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; font-size: 17px">
 {d.takeaways.map((t) => <li>{t}</li>)}
@@ -72,7 +73,7 @@ const extraCss = `.toc a{color:#1F2233;text-decoration:none;font-size:15px}.toc 
 
 {d.faqs.length > 0 && (
 <Fragment>
-<h2 id="faq" class="h2" style="color: #0B2A6F; padding-top: 12px; scroll-margin-top: 100px">Frequently Asked Questions</h2>
+<h2 id="faq" class="h2" style="color: #0B2A6F; padding-top: 12px; scroll-margin-top: 100px">Frequently Asked <span class="acc">Questions</span></h2>
 {d.faqs.map((f) => (
 <div style="border: 1px solid #DDE1FF; border-radius: 16px; padding: 18px 22px"><h3 style="margin: 0; font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: 18px; line-height: 1.4; color: #0B2A6F">{f.q}</h3><p style="margin: 0; padding-top: 10px; font-size: 17px">{f.a}</p></div>
 ))}
@@ -98,18 +99,18 @@ const extraCss = `.toc a{color:#1F2233;text-decoration:none;font-size:15px}.toc 
 {d.faqs.length > 0 && <a href="#faq">FAQs</a>}
 </nav>
 )}
-<div style="background: #0B2A6F; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="background: linear-gradient(135deg, #0B2A6F 0%, #1C3FB8 100%); color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <p class="eyebrow" style="color: #FFCA00">Need a hand?</p>
 <p style="margin: 0; font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 22px; line-height: 1.25">Get a free SEO check for your business.</p>
-<a class="pill" href={CALENDLY} target="_blank" rel="noopener" style="background: #3354FF; color: #FFFFFF; font-size: 15px">Book a Strategy Call</a>
+<a class="pill" href={CALENDLY} target="_blank" rel="noopener" style="background: #0B2A6F; color: #FFFFFF; font-size: 15px">Book a Strategy Call</a>
 </div>
 </aside>
 </div>
 
 {related.length > 0 && (
-<section style="background: #F9FAFF">
+<section style="background: #F8F7F3">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 28px; padding-top: 72px; padding-bottom: 72px">
-<h2 class="h2" style="color: #0B2A6F">Keep Reading</h2>
+<h2 class="h2" style="color: #0B2A6F">Keep <span class="acc">Reading</span></h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 28px">
 {related.map((p) => (
 <a href={`/blog/${p.id}/`} style="text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 12px"><PostCover category={p.data.category} image={p.data.image} alt={p.data.imageAlt} height={180} iconSize={40} /><span class="cat">{p.data.category}</span><span class="h3" style="color: #0B2A6F">{p.data.title}</span></a>
@@ -119,10 +120,10 @@ const extraCss = `.toc a{color:#1F2233;text-decoration:none;font-size:15px}.toc 
 </section>
 )}
 
-<section style="background: #3354FF; color: #FFFFFF">
+<section class="band" style="color: #FFFFFF">
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; padding-top: 64px; padding-bottom: 64px">
-<h2 class="h2" style="color: #FFFFFF; font-size: 34px; max-width: 680px">Want This Done for Your Business Instead?</h2>
-<a class="pill" href={CALENDLY} target="_blank" rel="noopener" style="background: #FFCA00; color: #001C44">Book a Free Strategy Call</a>
+<h2 class="h2" style="color: #FFFFFF; font-size: 34px; max-width: 680px">Want This Done for Your <span class="acc">Business Instead?</span></h2>
+<a class="pill" href={CALENDLY} target="_blank" rel="noopener" style="background: #FFFFFF; color: #0B2A6F; box-shadow: 0 8px 24px rgba(11, 42, 111, .10)">Book a Free Strategy Call</a>
 </div>
 </section>
 </BaseLayout>
