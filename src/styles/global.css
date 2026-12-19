@@ -186,3 +186,8 @@ a { text-underline-offset: 3px; }
 .band .pill { background: #FFFFFF !important; color: #0B2A6F !important; }
 .band > .wrap { max-width: 1136px !important; }
 @media (min-width: 861px) { .band > .wrap { width: calc(100% - 64px); } }
+/* Blog photos with credits (e.g. Unsplash) */
+.prose figure.photo { margin: 28px 0; }
+.prose figure.photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; }
+.prose figure.photo figcaption { margin-top: 8px; font-size: 13px; color: #6b7086; }
+.prose figure.photo figcaption a { color: inherit; }
