@@ -191,3 +191,8 @@ a { text-underline-offset: 3px; }
 .prose figure.photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; }
 .prose figure.photo figcaption { margin-top: 8px; font-size: 13px; color: #6b7086; }
 .prose figure.photo figcaption a { color: inherit; }
+/* Long code lines scroll inside their box instead of widening the page */
+.prose { min-width: 0; }
+.prose pre { max-width: 100%; }
+article { min-width: 0; }
+article p, article li, article td { overflow-wrap: break-word; }

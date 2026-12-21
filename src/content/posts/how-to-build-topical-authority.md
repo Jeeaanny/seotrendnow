@@ -1,10 +1,10 @@
 ---
 title: "How to Build Topical Authority: A Topic Cluster Plan for Small Business Websites"
 seoTitle: "How to Build Topical Authority With Topic Clusters"
-description: "Topical authority helps you rank on Google and get cited by AI. Learn how to plan topic clusters, map pages to questions, and build authority in 4 months."
+description: "Topical authority helps you rank on Google and get cited by AI. Learn how to plan topic clusters, map pages to questions, and build authority with a steady publishing plan."
 subtitle: "How to show Google and AI tools that you're the expert on your topic, without publishing hundreds of posts."
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-21
 category: "Content Strategy"
 image: ./images/how-to-build-topical-authority/how-to-build-topical-authority.png
 imageAlt: "Topic cluster diagram with a pillar page about divorce in Florida linked to related subtopic pages"
@@ -22,6 +22,12 @@ faqs:
     a: "There's no magic number. For a local service business, 10 to 15 strong pages on one core topic is often enough to see results. What matters more is that you cover the questions customers really ask, that each page adds something useful, and that the pages link together clearly."
   - q: "Does topical authority matter for AI search?"
     a: "Yes. AI features split questions into many related searches and pull the best page for each. A site that covers the whole topic has more chances to be one of those sources. Industry analysis of the 2026 Google core updates also found that topical depth and first-hand experience tended to win over high-volume publishing."
+  - q: "What is a topical authority map?"
+    a: "A topical authority map is a table that lists every page in a topic cluster, with the main question each page answers, what the searcher wants, the page type and its status. It shows what you've covered, what's missing and which pages might compete with each other. Some people call it a topical matrix."
+  - q: "How do I improve topical authority on an existing site?"
+    a: "Start with what you have. List your current pages on the topic, merge any that answer the same question, update thin pages with real detail from your work, then fill the gaps with new pages. Link everything to one pillar page. Improving and connecting existing pages often helps faster than publishing new ones."
+  - q: "How does topical authority work in B2B SEO?"
+    a: "The same way, with different questions. B2B buyers research longer and involve more people, so a cluster should cover the whole buying journey: the problem, the options, costs, how to compare providers and how to get buy-in internally. Case studies and real numbers from your own projects carry extra weight."
 ---
 
 To build topical authority, pick one topic your customers care about and cover it in depth with a topic cluster: one pillar page for the broad topic, linked to focused pages that each answer one question. When you cover a subject that thoroughly, Google and AI tools start to treat you as a go-to source for it.
@@ -67,13 +73,13 @@ This is your raw material. Gather questions from:
 
 - **Google's "People also ask" box** and autocomplete for your main topic
 - **Your own calls and emails.** What do people ask before they book?
-- **Your Search Console data.** Look at the queries you already get impressions for
+- **Your Search Console data.** Look at the queries you already get impressions for. A regex filter pulls out the long-tail questions in seconds. I show how in [how to create long-tail content clusters](/blog/long-tail-content-clusters/).
 - **AI tools.** Ask ChatGPT what questions people have about your topic, then check them against real search data
 - **Forums like Reddit**, where people describe their situation in their own words
 
 Don't filter yet. Aim for 40 to 60 questions.
 
-## Step 3: Group questions into pages
+## Step 3: Group questions into pages and build your topical authority map
 
 Now sort the questions into groups. Each group becomes one page. Questions that a searcher would expect answered together belong on the same page.
 
@@ -81,7 +87,7 @@ For example, "How much does a divorce cost in Florida?", "Are attorney fees spli
 
 ![Topic map table listing each page's main question, what the searcher wants, the page type and status](./images/how-to-build-topical-authority/topic-map.png)
 
-Put it in a simple topic map: one row per page, with the main question, what the searcher wants to do, the page type and its status. The golden rule: **one main question per page.** If two rows target the same search, merge them. Otherwise your pages compete with each other, which is called keyword cannibalization.
+Put it in a topical authority map, sometimes called a topical matrix. It's a simple table with one row per page and five columns: the main question, what the searcher wants to do, the page type (pillar, cluster or service page), its status, and which pages it should link to. The golden rule: **one main question per page.** If two rows target the same search, merge them. Otherwise your pages compete with each other, which is called keyword cannibalization.
 
 ## Step 4: Find the gaps
 
@@ -131,9 +137,19 @@ A realistic four-month plan:
 
 That's seven strong pages in four months. Keep going until the cluster covers the main questions, then start your second topic.
 
+## How to build topical authority for AEO and LLMs
+
+To build topical authority for AEO (answer engine optimization) and AI tools like ChatGPT and Gemini, use the same cluster, then make every page easy to quote and back it up outside your site. AI answers pull short, clear facts from sources they trust, so the plan changes in three small ways:
+
+- **Answer each question in the first two sentences.** One heading per question, phrased the way people ask it.
+- **Keep your facts the same on every page.** Your prices, service areas and business details should match across the pillar, the cluster pages and your listings.
+- **Get mentioned on other sites.** Reviews, local news and industry directories all count. In my work, AI tools tend to recommend businesses that other sources back up, not just the ones with the best website.
+
+Then track whether it's working with the [GEO metrics](/blog/geo-metrics/) that matter, and see [how to get your business recommended by ChatGPT](/blog/how-to-get-your-business-recommended-by-chatgpt/) for the ChatGPT side.
+
 ## How to tell if it's working
 
-Give the cluster three to six months, then look for:
+Give the cluster time to settle, then look for:
 
 - **More queries.** In Search Console, the number of different searches your cluster pages show up for should grow.
 - **Rising average position** for the pillar page's main keyword.

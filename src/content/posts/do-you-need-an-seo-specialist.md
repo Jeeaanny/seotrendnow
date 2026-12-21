@@ -4,6 +4,7 @@ seoTitle: "Do You Need an SEO Specialist for Your Local Business?"
 description: "Not every local business needs an SEO specialist. See when DIY works, the signs it's time to hire, what it costs and what you get for it."
 subtitle: "An honest answer from someone who does this for a living, including when you don't need one."
 date: 2026-11-24
+updated: 2026-12-21
 category: "Local SEO"
 image: ./images/do-you-need-an-seo-specialist/do-you-need-an-seo-specialist.png
 imageAlt: "Decision card asking whether a local business should do it yourself or hire help"
@@ -19,8 +20,14 @@ faqs:
     a: "There's no fixed timeline, and anyone who guarantees one is guessing. It depends on your market, your competitors and where your site starts. In one of my projects, searches finding a junk removal company rose 75% in the first 30 days after I fixed its profile and service pages, but every market moves at its own pace."
   - q: "Can I do SEO for my business for free?"
     a: "Yes, the basics cost nothing but time. A complete Google Business Profile, clear service pages, Google Search Console and matching business details across your listings are all free. Paid tools and expert help become useful once the market gets competitive."
-  - q: "Should I hire a local SEO specialist or a general one?"
+  - q: "Should I work with a local SEO expert or a general one?"
     a: "Hire someone with local experience if most of your customers come from your area. Local work has its own tasks, like Google Business Profile optimization, map pack rankings, reviews and listings, that general specialists often skip. Ask to see local results, such as map rankings or calls from a Business Profile."
+  - q: "Can I do SEO myself, or do I need to hire an expert?"
+    a: "You can do the basics yourself if you have one location, few competitors and a few hours a week: a complete Google Business Profile, one clear page per service, Search Console and matching business details everywhere. Hire an expert when competitors outrank you, calls drop, you run several locations or technical problems keep pages out of Google."
+  - q: "Do I need an SEO company or agency?"
+    a: "Usually not, if you run a single-location local business. A freelance specialist gives you one expert who does the work directly, often for less. An agency makes more sense for large or multi-location brands that need a team for content, ads, design and SEO at once."
+  - q: "When should a contractor hire an SEO specialist?"
+    a: "When the phone depends on Google and you're not showing up where you work. Common signs: you appear in the map pack near your shop but not across your service area, competitors with fewer reviews outrank you, or you're adding a new service or town. Contractors often see the biggest gains from Business Profile work and one strong page per service and area."
 ---
 
 You don't always need an SEO specialist for your local business. If you have few competitors, one location and a few spare hours a week, you can handle the basics yourself, but hiring usually pays off once competitors outrank you, calls drop or you run several locations.
@@ -36,6 +43,18 @@ Google itself says that if you run a small local business, [you can probably do 
 3. **Complexity.** Do you run one simple site, or several locations and dozens of pages?
 
 Low competition, spare time and a simple site point to DIY. If two or three of those go the other way, hiring usually pays off.
+
+## Who needs SEO services?
+
+Any business whose customers search online before they buy needs SEO, but not every business needs to pay for SEO services. Paid help makes the most sense for:
+
+- **Local service businesses** like contractors, plumbers, HVAC companies, clinics and law firms, where one new customer is worth a lot
+- **Businesses in busy markets**, where several competitors fight for the same searches and map pack spots
+- **Businesses with several locations or service areas**, which need pages and listings for each one
+- **New businesses**, which need to show up from scratch
+- **Businesses whose calls or bookings from Google have dropped**
+
+You may not need paid SEO yet if you're fully booked from referrals, or if your customers don't search for what you offer. In that case, the free basics below are enough.
 
 ## When you can do local SEO yourself
 

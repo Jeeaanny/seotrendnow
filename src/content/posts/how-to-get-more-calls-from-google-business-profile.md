@@ -4,7 +4,7 @@ seoTitle: "How to Get More Calls From Your Google Business Profile"
 description: "Want more calls from your Google Business Profile? Find the questions customers ask before they call, build one page that answers them, and get it indexed."
 subtitle: "Find the question customers ask right before they pick up the phone, then build the page that answers it."
 date: 2026-11-17
-updated: 2026-11-25
+updated: 2026-12-21
 category: "Local SEO"
 image: ./images/how-to-get-more-calls-from-google-business-profile/how-to-get-more-calls-from-google-business-profile.png
 imageAlt: "Chart of calls from a Google Business Profile rising over time"
@@ -20,8 +20,10 @@ faqs:
     a: "Yes. Google looks at the website linked to your profile to understand what you do and where. Strong, relevant service pages on that site support your rankings in the map pack. A helpful page also turns more of those profile visits into calls."
   - q: "Should I put prices on my website?"
     a: "In most trades, yes. Customers search for costs before they call, and a page that gives honest price ranges earns their trust. You don't need exact quotes. Use ranges from your own recent jobs, explain what changes the price, and invite people to call for a firm number."
+  - q: "How do I get more phone calls for my business?"
+    a: "Make it easy to find you and easy to call. Complete your Google Business Profile with the right categories, photos and reviews, build one clear page for each service with a tap-to-call button near the top, and answer the questions customers ask before they call, like cost. Then track calls in your Business Profile's Performance report."
   - q: "How long until a new page brings in calls?"
-    a: "After you request indexing, Google often picks up a new page within days. Rankings for local questions usually build over four to twelve weeks, depending on competition. Watch Search Console for the page's first impressions, then watch your Calls report month over month."
+    a: "There's no fixed timeline. After you request indexing, Google often picks up a new page quickly, but how fast it ranks depends on your competition and where your site starts. Watch Search Console for the page's first impressions, then watch your Calls report month over month."
 ---
 
 To get more calls from your Google Business Profile, find the question customers ask right before they call, like what a job costs, and build one page on your website that answers it clearly. Most people research before they pick up the phone, and they call the business that answers their question first.

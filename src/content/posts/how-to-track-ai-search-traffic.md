@@ -4,7 +4,7 @@ seoTitle: "How to Track AI Search Traffic in GA4 and Search Console"
 description: "See how much traffic ChatGPT, Perplexity and Google's AI Overviews send you. Set up GA4's AI Assistant channel, Search Console's AI report and a mention log."
 subtitle: "Where AI visits show up in your reports, where they hide, and a simple monthly routine to measure them."
 date: 2026-11-17
-updated: 2026-12-09
+updated: 2026-12-21
 category: "AI Search"
 image: ./images/how-to-track-ai-search-traffic/how-to-track-ai-search-traffic.png
 imageAlt: "GA4 traffic acquisition report with the new AI Assistant channel highlighted"
@@ -22,11 +22,15 @@ faqs:
     a: "Yes. Since December 1, 2026, Search Console's Generative AI performance report shows clicks, impressions and CTR from AI Overviews and AI Mode, by page, country, device and date. It counts both features together and doesn't show queries."
   - q: "Can I track AI Overviews for a specific city or region?"
     a: "Not in Search Console. The Generative AI performance report breaks impressions down by country, but not by city or region. For city-level checks, search your main keywords from that area or use a rank tracker that records AI Overviews from a set location. Check that a tool actually tracks AI Overviews before you pay for it."
+  - q: "How do I track AI Mode in Google Search Console?"
+    a: "Open Search Console, go to Performance and choose the Generative AI report. It shows clicks, impressions and CTR from AI Mode and AI Overviews together. There's no filter to see AI Mode on its own yet, and the report doesn't show which questions people asked."
+  - q: "How do I get more traffic from AI search?"
+    a: "Answer specific questions clearly near the top of your pages, keep your business details the same everywhere, and earn mentions on other trusted sites. Then give people a reason to click. For one of my dental clinic clients, pricing pages got a 6 to 10% click rate from AI answers, while general guides got almost none."
   - q: "Is AI search traffic worth tracking if it's small?"
     a: "Yes. For most local businesses it's still a small share of visits, but it tends to convert well because people arrive after the AI has already recommended you. Tracking it now gives you a baseline, so you can see whether your AI visibility work is paying off."
 ---
 
-To track AI search traffic, check the AI Assistant channel in GA4 for visits from chatbots like ChatGPT and Gemini, and the Generative AI performance report in Search Console for impressions in AI Overviews and AI Mode. Neither tool shows everything, so add tagged links and a monthly AI mention log to fill the gaps.
+To track AI search traffic, check the AI Assistant channel in GA4 for visits from chatbots like ChatGPT and Gemini, and the Generative AI performance report in Search Console for clicks and impressions from AI Overviews and AI Mode. Neither tool shows everything, so add tagged links and a monthly AI mention log to fill the gaps.
 
 "Are we getting any traffic from ChatGPT?" It's one of the most common questions in SEO right now. Until 2026, the honest answer was "probably, but it's hard to tell." Then Google Analytics added its AI channel in May, and Search Console added its AI report in June. Here's how to set them up and how to read them together.
 
