@@ -65,7 +65,7 @@ Start with one topic, not five. Choose the one that:
 - You have real expertise and experience in
 - Has enough related questions to support 10 or more pages
 
-For a family law firm, that might be divorce. For a dental clinic, implants or Invisalign. For a plumber, water heaters. You can build a second cluster later, once the first one is working.
+For a family law firm, that might be divorce. For a dental clinic, implants or Invisalign. For a plumber, water heaters. You can build a second cluster later, once the first one is working. See how I approach [law firm SEO](/industries/law-firm-seo/), [dental SEO](/industries/dental-seo/) and [home services SEO](/industries/home-services-seo/).
 
 ## Step 2: List every question your customers ask
 

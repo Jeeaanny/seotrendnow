@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import { getCaseStudies } from '../../lib/content';
-import { CALENDLY, SITE } from '../../consts';
+import { CALENDLY, SITE, SERVICES, INDUSTRIES } from '../../consts';
 import { authorRef, publisherRef } from '../../lib/schema';
 import { caseStudyCss } from '../../styles/page-css';
 
@@ -18,6 +18,19 @@ const d = cs.data;
 const { Content } = await render(cs);
 const hasBody = (cs.body ?? '').trim().length > 0;
 const ogImage = d.cardImage ? (await getImage({ src: d.cardImage, width: 1200, height: 630, format: 'jpg', quality: 82 })).src : undefined;
+// Links to the matching industry and service pages. Industries match on `tags`,
+// services match on the words in the `services` line of the case study.
+const INDUSTRY_TAGS: Record<string, string> = { 'dental-seo': 'Dental', 'home-services-seo': 'Home Services', 'law-firm-seo': 'Legal' };
+const SERVICE_WORDS: Record<string, RegExp> = {
+  'local-seo': /local seo|google business profile/i,
+  'technical-seo': /technical seo|schema/i,
+  'content-strategy': /content strategy|keyword research/i,
+  'ai-search-visibility': /ai search/i,
+};
+const related = [
+  ...INDUSTRIES.filter((i) => d.tags.includes(INDUSTRY_TAGS[i.slug])).map((i) => ({ href: `/industries/${i.slug}/`, label: i.label })),
+  ...SERVICES.filter((s) => SERVICE_WORDS[s.slug]?.test(d.services)).map((s) => ({ href: `/services/${s.slug}/`, label: s.label })),
+];
 const schema = [{
   '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
   url: new URL(`/results/${cs.id}/`, SITE.domain).href, author: authorRef, publisher: publisherRef,
@@ -121,6 +134,14 @@ const tagCss = `.tag{font-size:13px;font-weight:600;padding:4px 12px;border-radi
 <span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.25">{next.data.title}</span>
 <span style="font-weight: 700; color: #FFCA00">Read it</span>
 </a>
+)}
+{related.length > 0 && (
+<div style="flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding-top: 16px">
+<h2 class="h3" style="color: #0B2A6F">Services behind this result</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px">
+{related.map((r) => <a href={r.href} style="text-decoration: none; background: #FFFFFF; border: 1px solid #DDE1FF; border-radius: 18px; padding: 22px; color: #0B2A6F; font-weight: 700">{r.label}</a>)}
+</div>
+</div>
 )}
 </div>
 </section>

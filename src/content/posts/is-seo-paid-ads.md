@@ -112,7 +112,7 @@ Ask yourself these questions:
 
 - **Do you need calls right away?** Ads can start bringing calls soon after they go live. Free rankings build over time.
 - **Can you keep paying every month?** Ads only work while you pay. If the budget is tight, organic rankings give you something that keeps working after the work is done.
-- **Are you in a busy market?** In competitive industries like law or dental, clicks on ads get expensive. Strong rankings help you get calls without paying for every one.
+- **Are you in a busy market?** In competitive industries like law or dental, clicks on ads get expensive. Strong rankings, through [law firm SEO](/industries/law-firm-seo/) or [dental SEO](/industries/dental-seo/), help you get calls without paying for every one.
 - **Do you plan to stay in your area for years?** Then ranking without ads is worth building, because the work keeps paying off as long as you maintain it.
 
 For most local businesses, the answer is both: ads for calls now, free rankings for calls that don't depend on your ad budget. The most important thing is knowing which one you're paying for.

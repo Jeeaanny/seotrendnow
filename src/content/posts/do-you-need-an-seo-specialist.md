@@ -48,7 +48,7 @@ Low competition, spare time and a simple site point to DIY. If two or three of t
 
 Any business whose customers search online before they buy needs SEO, but not every business needs to pay for SEO services. Paid help makes the most sense for:
 
-- **Local service businesses** like contractors, plumbers, HVAC companies, clinics and law firms, where one new customer is worth a lot
+- **Local service businesses** like [contractors, plumbers and HVAC companies](/industries/home-services-seo/), [clinics](/industries/dental-seo/) and [law firms](/industries/law-firm-seo/), where one new customer is worth a lot
 - **Businesses in busy markets**, where several competitors fight for the same searches and map pack spots
 - **Businesses with several locations or service areas**, which need pages and listings for each one
 - **New businesses**, which need to show up from scratch

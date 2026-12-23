@@ -67,7 +67,7 @@ Here's the made-up HVAC company from above, with its listings side by side:
 
 Each ❌ is a small conflict. Together, they give Google four slightly different businesses to choose from.
 
-**A real example from my own work.** A junk removal client's website said "junk removal" while its Google Business Profile said "debris removal." Google had no clean signal for what the business did. We picked one term and matched it across the website, the profile and every directory listing, alongside a few other profile fixes. In the first 30 days, searches that found the business rose 75%. You can read the full [junk removal case study](/results/junk-removal-google-business-profile/).
+**A real example from my own [home services SEO](/industries/home-services-seo/) work.** A junk removal client's website said "junk removal" while its Google Business Profile said "debris removal." Google had no clean signal for what the business did. We picked one term and matched it across the website, the profile and every directory listing, alongside a few other profile fixes. In the first 30 days, searches that found the business rose 75%. You can read the full [junk removal case study](/results/junk-removal-google-business-profile/).
 
 ## Start with your master NAP
 

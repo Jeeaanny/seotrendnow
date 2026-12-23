@@ -69,6 +69,9 @@ replace the bracketed text, and remove `sample: true`. `order` sets its position
 Results page; `featured: true` puts it in the "Behind the strategy" slot. Screenshots go next
 to the file and are referenced like `cardImage: ./images/clinic-gsc.png`.
 
+The "Services behind this result" links fill themselves in. `tags` picks the industry page
+(`Dental`, `Home Services` or `Legal`) and the words in `services` pick the service pages.
+
 ## Editing page copy
 
 Home, About, Services, FAQ and Contact are in `src/pages/*.astro`. Edit the text directly.

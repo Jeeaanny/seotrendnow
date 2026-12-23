@@ -45,7 +45,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     included: [
       { title: 'Google Business Profile audit and optimization', text: 'Categories, services, attributes, description, photos and booking links set up the way Google reads them.' },
-      { title: 'Weekly GBP posts and Q&A', text: 'Fresh updates and answered questions that keep the profile active and answer what searchers ask.' },
+      { title: 'Weekly GBP posts and profile updates', text: 'Fresh posts and accurate details that keep the profile active and answer what searchers ask.' },
       { title: 'Citation building and NAP cleanup', text: 'Consistent name, address and phone across the directories that matter in your market.' },
       { title: 'Review request strategy', text: 'A simple, compliant process to ask happy clients for reviews and respond to every one.' },
       { title: 'Location and service-area pages', text: 'Pages that give Google a clear, local reason to rank you in each area you serve.' },
@@ -193,21 +193,21 @@ export const SERVICE_PAGES: ServicePage[] = [
     included: [
       { title: 'AI visibility audit across four tools', text: 'Test the questions your clients ask in ChatGPT, Perplexity, Gemini and AI Overviews and record who gets cited.' },
       { title: 'Entity and directory clean-up', text: 'Fix the outdated names, addresses and listings that confuse these tools about who you are.' },
-      { title: 'llms.txt setup', text: 'A plain-language summary of your business and key pages for AI assistants to read.' },
       { title: 'Answer-ready FAQ content', text: 'Clear, direct answers on your site that chatbots and AI Overviews can quote and link to.' },
       { title: 'Organization and entity schema', text: 'Structured data that ties your business, people, services and locations together.' },
       { title: 'Monthly AI citation tracking', text: 'Re-run the same questions each month to see where you are mentioned and what changed.' },
+      { title: 'llms.txt file (optional)', text: "A plain-text summary of your site for AI assistants. Google says you don't need one, so I only add it if you want it." },
     ],
     deliverables: [
       'AI visibility report with the questions tested and who was cited',
       'Entity and listing clean-up checklist',
-      'llms.txt file and schema ready to publish',
+      'Schema ready to publish, plus an llms.txt file if you want one',
       'Monthly citation tracking sheet',
     ],
     process: [
       { title: 'Benchmark', text: 'Ask the tools what your clients ask and record every answer and source.' },
       { title: 'Clean up the entity', text: 'Make your business details consistent everywhere these tools look.' },
-      { title: 'Publish answers', text: 'Add the content, schema and llms.txt that make your site easy to cite.' },
+      { title: 'Publish answers', text: 'Add the content and schema that make your site easy to cite.' },
       { title: 'Track', text: 'Re-test monthly and adjust based on which sources the tools trust.' },
     ],
     faqs: [

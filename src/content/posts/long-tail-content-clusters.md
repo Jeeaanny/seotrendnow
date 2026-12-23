@@ -123,7 +123,7 @@ Not every group needs a new page. For each question, I ask three things:
 | Is a sub-question of a page you already have | **Add a section** with a heading phrased like the question | "Topical authority map" became a section on my topical authority guide |
 | Has a short, direct answer | **Add an FAQ** to the related page | "How to track AI Mode in Search Console" became an FAQ on my AI tracking guide |
 
-This keeps your site focused. Every new page should answer a question no other page on your site answers. If two pages chase the same question, they compete with each other, which is called [keyword cannibalization](/blog/keyword-cannibalization-how-to-find-it-and-fix-it/).
+This keeps your site focused. Every new page should answer a question no other page on your site answers. If two pages chase the same question, they compete with each other, which is called keyword cannibalization.
 
 ## Step 5: Answer each question directly
 

@@ -1,12 +1,13 @@
 ---
 import '@fontsource/archivo/700.css';
-import '@fontsource/archivo/800.css';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/inter/700.css';
-import '@fontsource/playfair-display/latin-500-italic.css';
+import '../styles/fonts.css';
 import '../styles/global.css';
+import archivoFont from '@fontsource/archivo/files/archivo-latin-800-normal.woff2?url';
+import playfairFont from '@fontsource/playfair-display/files/playfair-display-latin-500-italic.woff2?url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, PRELAUNCH } from '../consts';
@@ -55,6 +56,9 @@ if (breadcrumb?.length) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
+  <!-- Headline fonts, needed for the first paint (see src/styles/fonts.css) -->
+  <link rel="preload" as="font" type="font/woff2" href={archivoFont} crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href={playfairFont} crossorigin />
   <meta name="description" content={description} />
   <meta name="robots" content={robots} />
   <link rel="canonical" href={canonical} />

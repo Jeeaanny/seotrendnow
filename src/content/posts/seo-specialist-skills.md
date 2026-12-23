@@ -75,7 +75,7 @@ A good specialist doesn't just run a tool and send you a list of 200 warnings. T
 
 Keyword research is about more than search volume. Someone who types "AC repair near me" wants a technician today. Someone who types "how much does AC repair cost" is still comparing. Those two searches need two different pages, and a good specialist knows which page should answer which search.
 
-The most common problem I find is two pages on the same site going after the same search. Google then has to guess which one to show, and often shows neither well. That's called [keyword cannibalization](/blog/keyword-cannibalization-how-to-find-it-and-fix-it/), and it's usually an easy fix once you spot it.
+The most common problem I find is two pages on the same site going after the same search. Google then has to guess which one to show, and often shows neither well. That's called keyword cannibalization, and it's usually an easy fix once you spot it.
 
 **How to check it:** ask for a keyword map, a simple list of your main pages and the searches each one targets. If no list exists, or two pages share the same main search, the research skill is missing.
 
@@ -99,7 +99,7 @@ Good on-page work also covers the basics people skip: a clear [title tag](/blog/
 <figcaption>Photo by <a href="https://unsplash.com/@hjkp?utm_source=seotrendnow&utm_medium=referral" target="_blank" rel="noopener noreferrer">henry perks</a> on <a href="https://unsplash.com/?utm_source=seotrendnow&utm_medium=referral" target="_blank" rel="noopener noreferrer">Unsplash</a></figcaption>
 </figure>
 
-For home service businesses and clinics, the map pack (the three businesses Google shows with a map) often brings more calls than the regular results. Local SEO covers your Google Business Profile, your reviews, your listings on other sites and service pages built for the towns you serve.
+For [home service businesses](/industries/home-services-seo/) and [clinics](/industries/dental-seo/), the map pack (the three businesses Google shows with a map) often brings more calls than the regular results. Local SEO covers your Google Business Profile, your reviews, your listings on other sites and service pages built for the towns you serve.
 
 The skill that separates a good local specialist is measuring across your whole service area, not from one spot. A roofing contractor I worked with in Virginia ranked in the top 3 only close to its office. After weekly Business Profile work, stronger service pages, location schema and technical fixes, it went from 29 to 98 points in the top 3 on a 518-point rank grid.
 
