@@ -21,7 +21,7 @@ faqs:
   - q: "What is a geo-grid ranking scan?"
     a: "A geo-grid scan checks where businesses rank for one keyword from many points on a map, like a 7 by 7 grid around an address. Tools such as Local Falcon, BrightLocal and Local Viking run these scans. You can scan competitors, not just your own business."
   - q: "Will moving my business hurt my Google rankings?"
-    a: "It can, at least for a while. Google may ask you to verify the new address, and your rankings will shift to the new area. Keeping the same phone number, updating your citations quickly and moving into a spot without a strong same-category neighbour all help you recover faster."
+    a: "It can, at least for a while. Google may ask you to verify the new address, and your rankings will shift to the new area. Keeping the same phone number, updating your citations quickly and moving into a spot without a strong same-category neighbor all help you recover faster."
 ---
 
 Before you sign a lease, run a geo-grid scan for your main keyword around the address to see which competitors already rank there. Proximity is one of the strongest factors in Google's local rankings, and a stronger business in the same category nearby can filter you out of the map pack.
@@ -36,7 +36,7 @@ You can check all of this in an afternoon. Below you'll find why your address ma
 
 Google ranks local results on three things: **relevance**, **distance** and **prominence**. Relevance is how well your profile matches the search. Prominence is how well known you are, which comes from reviews, links and mentions. Distance is how close your business is to the person searching.
 
-You can improve relevance and prominence every month. Distance is fixed the day you sign. It sets the area where you have a fair shot at the top three. Move a mile in the wrong direction, and you may spend years and a lot of money trying to rank in a neighbourhood that's now out of reach.
+You can improve relevance and prominence every month. Distance is fixed the day you sign. It sets the area where you have a fair shot at the top three. Move a mile in the wrong direction, and you may spend years and a lot of money trying to rank in a neighborhood that's now out of reach.
 
 ![Geo-grid comparison of two possible sites, one next to a market leader with poor rankings and one two miles away with strong rankings](./images/check-local-seo-before-new-business-location/geo-grid-site-a-vs-b.png)
 
@@ -54,7 +54,7 @@ The SEO community calls this the **Possum filter**, after the 2016 update that m
 - Businesses very close together on the same street.
 - Practitioners who share an office, like lawyers or doctors with individual listings at one practice address.
 
-The filter isn't a penalty. Your listing still exists, and you can still rank for searches where you're clearly the best match. But for the broad searches that bring most calls, like "physical therapy near me," the stronger neighbour usually wins and you disappear.
+The filter isn't a penalty. Your listing still exists, and you can still rank for searches where you're clearly the best match. But for the broad searches that bring most calls, like "physical therapy near me," the stronger neighbor usually wins and you disappear.
 
 So if your dream space is in the same building as the established leader in your category, that's a red flag. Not a dealbreaker every time, but a serious one.
 

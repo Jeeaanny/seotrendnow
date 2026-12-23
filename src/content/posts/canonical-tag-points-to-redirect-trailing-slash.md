@@ -33,7 +33,7 @@ I ran into this on a client audit recently. Semrush flagged about two-thirds of 
 You'll usually notice it in an audit tool first. Depending on the tool, it shows up as:
 
 - **Semrush:** "Incorrect pages found in sitemap.xml"
-- **Screaming Frog:** pages listed as **Canonicalised** in the Canonicals tab, where the canonical differs from the URL
+- **Screaming Frog:** pages listed as **Canonicalized** in the Canonicals tab, where the canonical differs from the URL
 - **Ahrefs Site Audit:** "Canonical points to redirect"
 - **Google Search Console:** in URL Inspection, the **user-declared canonical** and the **Google-selected canonical** don't match
 

@@ -9,13 +9,13 @@ category: "AI Search"
 image: ./images/how-to-track-ai-search-traffic/how-to-track-ai-search-traffic.png
 imageAlt: "GA4 traffic acquisition report with the new AI Assistant channel highlighted"
 takeaways:
-  - "GA4 now groups visits from recognised AI chatbots like ChatGPT, Gemini and Claude into an AI Assistant channel, with no setup."
+  - "GA4 now groups visits from recognized AI chatbots like ChatGPT, Gemini and Claude into an AI Assistant channel, with no setup."
   - "Clicks from Google's AI Overviews and AI Mode count as Organic Search in GA4, not as AI traffic."
   - "Search Console's Generative AI performance report shows impressions, and since December 1, 2026, clicks and CTR from AI Overviews and AI Mode."
   - "GA4 undercounts AI traffic. App visits and copied links land in Direct, so add a monthly AI mention log."
 faqs:
   - q: "How do I see ChatGPT traffic in Google Analytics?"
-    a: "Open Reports, then Acquisition, then Traffic acquisition, and look for the AI Assistant row in the session default channel group. GA4 added it in May 2026 for recognised AI chatbots. You can also search session source for chatgpt.com, since ChatGPT adds utm_source=chatgpt.com to many links it cites."
+    a: "Open Reports, then Acquisition, then Traffic acquisition, and look for the AI Assistant row in the session default channel group. GA4 added it in May 2026 for recognized AI chatbots. You can also search session source for chatgpt.com, since ChatGPT adds utm_source=chatgpt.com to many links it cites."
   - q: "Why is my ChatGPT traffic showing as Direct?"
     a: "Visits from the ChatGPT mobile app, and links people copy and paste, often arrive with no referrer. GA4 can't tell where they came from, so it files them under Direct. That's why GA4 numbers for AI traffic are a minimum, not a total."
   - q: "Can I see AI Overview clicks in Search Console?"
@@ -42,7 +42,7 @@ Different AI tools send visits in different ways, so they land in different plac
 
 - **ChatGPT on the web:** Usually passes a referrer, and ChatGPT adds `utm_source=chatgpt.com` to many links it cites. GA4 can identify these visits.
 - **ChatGPT mobile app:** Often sends no referrer, so visits fall into **Direct**.
-- **Gemini, Claude and other chatbots:** Recognised assistants go to the new AI Assistant channel. Smaller tools may still show as Referral.
+- **Gemini, Claude and other chatbots:** Recognized assistants go to the new AI Assistant channel. Smaller tools may still show as Referral.
 - **Google AI Overviews and AI Mode:** These count as **Organic Search**. GA4 can't separate them from regular Google clicks.
 - **Copied and pasted links:** No referrer, so they land in Direct.
 
@@ -50,7 +50,7 @@ Keep this in mind whenever you read the numbers. GA4 shows you a floor, not a to
 
 ## Step 1: Check GA4's AI Assistant channel
 
-On May 13, 2026, Google added an **AI Assistant** channel to GA4's default channel group. You don't need to set anything up. When GA4 recognises a visit from an AI chatbot like ChatGPT, Gemini or Claude, it sets the medium to `ai-assistant` and reports the visit under the AI Assistant channel.
+On May 13, 2026, Google added an **AI Assistant** channel to GA4's default channel group. You don't need to set anything up. When GA4 recognizes a visit from an AI chatbot like ChatGPT, Gemini or Claude, it sets the medium to `ai-assistant` and reports the visit under the AI Assistant channel.
 
 ![GA4 traffic acquisition report showing Organic Search, Direct, a new AI Assistant row, Referral and Organic Social](./images/how-to-track-ai-search-traffic/ga4-ai-assistant-channel.png)
 
@@ -64,7 +64,7 @@ To find it:
 
 Then click through to see which landing pages those visitors arrive on. Those pages are the ones AI tools trust enough to link. They're usually your best candidates to strengthen further.
 
-> **Tip:** Add a secondary dimension of **Session source** to see which assistant sent each visit. Keep an eye on **Referral** too, for AI tools GA4 doesn't recognise yet.
+> **Tip:** Add a secondary dimension of **Session source** to see which assistant sent each visit. Keep an eye on **Referral** too, for AI tools GA4 doesn't recognize yet.
 
 If you built a custom AI channel group with a regex before May 2026, don't delete it straight away. Compare the two for a month first, so you know what each one catches.
 

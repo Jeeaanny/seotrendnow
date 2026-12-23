@@ -42,19 +42,23 @@ if (breadcrumb?.length) {
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tags: keep first in <head>, one set per page.
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Google tags: keep at the top of <head>, one set per page.
        GTM-MTTTX8MS = Tag Manager container (for future tags).
        G-46WS6MSP17 = GA4 stream, sent directly. Do NOT also add a GA4 tag inside GTM, or visits count twice. -->
+  <script is:inline>
+    // Standard Tag Manager start event. "All Pages" triggers need it to fire.
+    window.dataLayer = window.dataLayer || [];
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  </script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MTTTX8MS" is:inline></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-46WS6MSP17" is:inline></script>
   <script is:inline>
-    window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-46WS6MSP17');
   </script>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <!-- Headline fonts, needed for the first paint (see src/styles/fonts.css) -->
   <link rel="preload" as="font" type="font/woff2" href={archivoFont} crossorigin />
@@ -90,5 +94,9 @@ if (breadcrumb?.length) {
     <slot />
   </main>
   <Footer />
+  <script>
+    import { trackLinkClicks } from '../scripts/track-leads';
+    trackLinkClicks();
+  </script>
 </body>
 </html>

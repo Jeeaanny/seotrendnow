@@ -29,7 +29,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     h1: 'Local SEO Services and Google Business Profile Optimization',
     title: 'Local SEO Services & Google Business Profile Optimization',
     description: 'Local SEO and Google Business Profile optimization for clinics, law firms and service businesses: map-pack rankings, citations, reviews and location pages.',
-    intro: 'Show up in the map pack in every suburb and neighbourhood you serve, and turn profile views into calls, direction requests and bookings. Built for clinics, law firms and service businesses.',
+    intro: 'Show up in the map pack in every suburb and neighborhood you serve, and turn profile views into calls, direction requests and bookings. Built for clinics, law firms and service businesses.',
     icon: 'pin',
     caseTags: ['Local SEO'],
     bestFor: [
@@ -41,7 +41,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       'Competitors with fewer reviews outrank you in the map pack',
       'Your Google Business Profile gets views but few calls',
       'Your business name, address or phone differs across directories',
-      'You rank near your office but disappear a few kilometres away',
+      'You rank near your office but disappear a few miles away',
     ],
     included: [
       { title: 'Google Business Profile audit and optimization', text: 'Categories, services, attributes, description, photos and booking links set up the way Google reads them.' },
@@ -126,12 +126,12 @@ export const SERVICE_PAGES: ServicePage[] = [
     name: 'Keyword & Content Strategy',
     h1: 'SEO Content Strategy and Keyword Research Services',
     title: 'SEO Content Strategy & Keyword Research Services',
-    description: 'Keyword research, keyword mapping, cannibalization audits, topic clusters and content calendars that turn blog and service pages into booked enquiries.',
+    description: 'Keyword research, keyword mapping, cannibalization audits, topic clusters and content calendars that turn blog and service pages into booked inquiries.',
     intro: 'Give every page one clear job, stop your own pages from competing, and publish content that answers what your customers search for. Built for home service businesses, clinics and other local businesses.',
     icon: 'grid',
     caseTags: ['Content'],
     bestFor: [
-      'Businesses with a blog that brings traffic but no enquiries',
+      'Businesses with a blog that brings traffic but no inquiries',
       'Service pages stuck on page two',
       'Teams with writers who need clear briefs and a plan',
     ],
@@ -159,7 +159,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       { title: 'Research', text: 'Keywords, search intent and competitor content for every service you offer.' },
       { title: 'Map', text: 'Assign each keyword to one page and flag the pages that overlap.' },
       { title: 'Plan', text: 'Turn the gaps into a calendar of new pages, rewrites and merges.' },
-      { title: 'Publish and measure', text: 'Brief, review and publish, then track rankings, clicks and enquiries per page.' },
+      { title: 'Publish and measure', text: 'Brief, review and publish, then track rankings, clicks and inquiries per page.' },
     ],
     faqs: [
       { q: 'What is keyword cannibalization?', a: 'It happens when several of your pages target the same search, so Google splits its attention between them and none ranks as well as one strong page would.' },

@@ -11,7 +11,7 @@ takeaways:
   - "Google Analytics 4 is free. You need a Google account and a way to add the Google tag to your website."
   - "Most website platforms, including WordPress, Shopify, Wix and Squarespace, let you paste your G- tag ID instead of editing code."
   - "Check the Realtime report to confirm the tag works. Full reports take 24 to 48 hours to fill in."
-  - "On day one, set data retention to 14 months, exclude your own visits, link Search Console and mark your enquiries as key events."
+  - "On day one, set data retention to 14 months, exclude your own visits, link Search Console and mark your inquiries as key events."
 faqs:
   - q: "Is Google Analytics 4 free?"
     a: "Yes. The standard version of Google Analytics 4 is free. Google also sells Analytics 360 for large companies that need longer data retention and higher limits, but small and mid-sized businesses rarely need it."
@@ -25,7 +25,7 @@ faqs:
 
 To set up Google Analytics 4, create a free account at analytics.google.com, add a property and a web data stream, then install the Google tag on your website. Data can take up to 30 minutes to start showing in the Realtime report, and your full reports fill in within a day or two.
 
-Getting useful data takes a few extra settings that most guides skip. Below you'll find each step, the fastest way to add the tag on your platform, the settings to change on day one, and how to track the enquiries that matter to a local business.
+Getting useful data takes a few extra settings that most guides skip. Below you'll find each step, the fastest way to add the tag on your platform, the settings to change on day one, and how to track the inquiries that matter to a local business.
 
 ## Step 1: Create a Google Analytics account
 
@@ -79,7 +79,7 @@ Don't panic if your other reports look empty at first. Google says [data process
 
 If Realtime stays empty, see the fixes in [common GA4 setup problems](#common-ga4-setup-problems-and-how-to-fix-them) below.
 
-## Step 6: Track enquiries with key events
+## Step 6: Track inquiries with key events
 
 Key events are the actions you count as wins, like a form submission or a booking. Google renamed them from "conversions" in 2024. For a local business, these are usually the most useful:
 
@@ -87,7 +87,7 @@ Key events are the actions you count as wins, like a form submission or a bookin
 - **Thank-you page visits:** if your form sends people to a thank-you page, create an event for that page and mark it as a key event. It only counts people who actually finished the form.
 - **Phone taps:** GA4 doesn't track these by default. Set up a click event for `tel:` links in Tag Manager, then mark it as a key event.
 
-Once these are set, your reports show which pages and traffic sources bring in real enquiries, not just visits.
+Once these are set, your reports show which pages and traffic sources bring in real inquiries, not just visits.
 
 ![GA4 key events for a local business: form submissions, thank-you page visits and phone taps, each marked with a star](./images/how-to-set-up-google-analytics-4/ga4-key-events-for-local-business.png)
 

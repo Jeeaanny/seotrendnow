@@ -32,15 +32,15 @@ steps:
   - { title: "Optimized product names", text: "Renamed products using the words customers actually type into Google, instead of internal or supplier names." }
   - { title: "Rewrote titles and meta descriptions", text: "New title tags and meta descriptions on product, category and service pages, written to match search intent and earn the click." }
   - { title: "Fixed internal linking", text: "Rebuilt internal links across all pages so products, categories, blog posts and service pages support each other." }
-  - { title: "Optimized product images", text: "Optimized product images across the catalogue so they load well and are easier for Google to understand." }
+  - { title: "Optimized product images", text: "Optimized product images across the catalog so they load well and are easier for Google to understand." }
   - { title: "Added location pages", text: "Created pages for the areas the business serves, so it could show up for local cabinet supply and installation searches." }
 afterImage: ./images/kitchen-cabinet-organic-clicks/search-console-organic-clicks-growth.png
 afterCaption: "Google Search Console, 12 months of clicks (blue) and impressions (purple). The climb on the right follows the fixes."
 resultsText: "Clicks started climbing in the fourth month and kept rising. By the end of the six months, monthly organic clicks had gone from about 800 to 1,750, more than double. Impressions grew by 135% over the same stretch, so the site wasn't just getting more clicks from the same searches. It was showing up for far more of them."
 takeaways:
-  - "Publishing more blogs won't help if the site has duplicate signals, cannibalising posts and pages that miss search intent. Fix the foundation first."
+  - "Publishing more blogs won't help if the site has duplicate signals, cannibalizing posts and pages that miss search intent. Fix the foundation first."
   - "Merging weak, overlapping posts often does more than writing new ones."
-  - "Product names, titles and location pages that use customers' own words connect a catalogue to real local searches."
+  - "Product names, titles and location pages that use customers' own words connect a catalog to real local searches."
 ---
 
 ## How the numbers were measured

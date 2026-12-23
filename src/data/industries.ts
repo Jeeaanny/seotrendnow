@@ -55,7 +55,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       {
         pain: 'We want more implant and Invisalign patients, not just cleanings.',
         fix: 'I build one page per high-value treatment that answers cost, recovery and who does it.',
-        result: 'You get more enquiries for the treatments that grow your revenue.',
+        result: 'You get more inquiries for the treatments that grow your revenue.',
         why: 'Patients research big treatments for weeks, and they book the clinic that answered their questions.',
       },
       {
@@ -79,7 +79,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         pain: "We don't know if our marketing works.",
-        fix: 'I track calls, booking clicks and enquiries, and report them in plain English every month.',
+        fix: 'I track calls, booking clicks and inquiries, and report them in plain English every month.',
         result: 'You see which treatments and pages bring in patients.',
         why: 'Rankings mean nothing if the phone stays quiet.',
       },

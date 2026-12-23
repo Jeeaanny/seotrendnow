@@ -13,7 +13,7 @@ const filters = [...new Set(cards.flatMap((c) => c.data.tags))].filter((t) => !t
 const industries = new Set(cards.map((c) => c.data.industry).filter((t) => !t.startsWith('[')));
 ---
 <BaseLayout title="SEO Results & Case Studies | SEOTrendNow"
-  description="Real SEO case studies with the numbers: organic enquiries, map-pack rankings, AI citations and technical recoveries for clinics, law firms and local businesses."
+  description="Real SEO case studies with the numbers: organic inquiries, map-pack rankings, AI citations and technical recoveries for clinics, law firms and local businesses."
   breadcrumb={[{ name: 'Results', url: '/results/' }]}>
 <Fragment slot="head"><style is:inline set:html={resultsCss}></style></Fragment>
 

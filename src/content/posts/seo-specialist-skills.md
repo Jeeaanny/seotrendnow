@@ -12,7 +12,7 @@ takeaways:
   - "AI search is now a core skill. It appeared in 51% of 43 US SEO specialist job postings on Teal from July to December 2026."
   - "Google Search Console is the tool employers name most. It appeared in 67% of those postings."
   - "You can check most of these skills yourself with access to Search Console, your Google Business Profile and your monthly report."
-  - "Good SEO work links back to calls, bookings and enquiries, not just rankings."
+  - "Good SEO work links back to calls, bookings and inquiries, not just rankings."
 faqs:
   - q: "What are the most important SEO specialist skills?"
     a: "Technical SEO, search research, content writing, local SEO, AI search visibility, analytics and reporting, building trust off your site, and clear communication. For local businesses, local SEO and Google Business Profile work usually bring the fastest wins, while AI search visibility has become a must-have."
@@ -41,7 +41,7 @@ I've worked on SEO for multiple local businesses for more than three years, firs
 3. **Content and on-page writing:** pages that answer the question near the top, with real details.
 4. **Local SEO:** showing up on Google Maps and in the map pack across your whole service area.
 5. **AI search visibility:** getting named in ChatGPT, Google AI Overviews and other AI answers.
-6. **Analytics and reporting:** tying the work to calls, bookings and enquiries.
+6. **Analytics and reporting:** tying the work to calls, bookings and inquiries.
 7. **Off-site trust:** reviews, listings and mentions on other sites.
 8. **Communication:** explaining what matters, in plain words, and doing the most useful work first.
 
@@ -137,7 +137,7 @@ For that client, ChatGPT mentioned the business most often (17 times) and cited 
 
 ## 6. Analytics and reporting: is the work bringing in customers?
 
-Rankings are a means, not the goal. A good report starts with what you care about: calls, bookings, form enquiries and direction requests. Then it explains what changed and what happens next.
+Rankings are a means, not the goal. A good report starts with what you care about: calls, bookings, form inquiries and direction requests. Then it explains what changed and what happens next.
 
 For a kitchen cabinet supplier and installer, monthly organic clicks went from about 800 to 1,750 in 6 months after technical, content and local SEO fixes. The Search Console chart shows the steady climb:
 
@@ -187,7 +187,7 @@ You don't need to learn the craft to check whether the work is being done well. 
 
 Watch for these warning signs too:
 
-- Your report shows rankings but never mentions calls, bookings or enquiries.
+- Your report shows rankings but never mentions calls, bookings or inquiries.
 - You don't have your own access to Search Console or Google Analytics.
 - Your Google Business Profile hasn't been updated in months.
 - Every service page reads the same, with only the service name swapped.
