@@ -33,6 +33,8 @@ const caseStudies = defineCollection({
       description: z.string(),               // meta description
       summary: z.string(),                   // one sentence under the headline
       order: z.number().default(10),         // position on the Results page
+      date: z.coerce.date().optional(),      // day it was published (schema and sitemap)
+      updated: z.coerce.date().optional(),   // last real change, if any
       // Card on the Results page
       metric: z.string(),                    // e.g. "+62%"
       cardTitle: z.string(),                 // e.g. "organic enquiries for a multi-location clinic group"

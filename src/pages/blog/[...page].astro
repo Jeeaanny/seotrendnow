@@ -23,7 +23,12 @@ const pageUrl = (n: number) => (n === 1 ? '/blog/' : `/blog/page/${n}/`);
 const title = isFirst
   ? 'SEO Blog: Local SEO, Technical SEO & AI Search | SEOTrendNow'
   : `SEO Blog, Page ${page.currentPage} | SEOTrendNow`;
-const description = 'Straight answers on local SEO, Google Business Profile, technical SEO, content strategy and AI search for clinics, law firms and local businesses.';
+// Pages 2 and up name their page number and the topics on that page, so no two share a description.
+// (en-GB only leaves out the comma before "and", like the rest of the site.)
+const topics = new Intl.ListFormat('en-GB').format([...new Set(page.data.map((p) => p.data.category))].filter((c) => c !== 'Case Notes'));
+const description = isFirst
+  ? 'Straight answers on local SEO, Google Business Profile, technical SEO, content strategy and AI search for clinics, law firms and local businesses.'
+  : `SEOTrendNow blog, page ${page.currentPage} of ${page.lastPage}: guides on ${topics} for clinics, law firms and home service businesses.`;
 const schema = [{
   '@context': 'https://schema.org', '@type': 'Blog', name: 'The SEOTrendNow Blog',
   url: new URL('/blog/', SITE.domain).href,

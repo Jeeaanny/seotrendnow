@@ -1,4 +1,6 @@
 ---
+date: 2026-11-17
+updated: 2026-12-27
 order: 1
 featured: false
 title: "How a Dental Clinic in Singapore Became ChatGPT's First Recommendation for Its Core Service"

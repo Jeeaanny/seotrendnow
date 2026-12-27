@@ -10,16 +10,13 @@ Built with Astro, hosted on Cloudflare Workers (same setup as CDO Biz). Every pu
 
 ---
 
-## Going live: the PRELAUNCH switch
+## The PRELAUNCH switch
 
-`src/consts.ts` has `PRELAUNCH = true`. While it's on:
+The site is live: `src/consts.ts` has `PRELAUNCH = false`, so every page can be indexed and
+sample posts and case studies (`sample: true`) stay hidden.
 
-- every page has `noindex`, so Google won't index pages that still show `[placeholders]`
-- the sample case studies and sample blog posts are visible so you can review the layout
-
-When your real numbers, case studies and first posts are in, set `PRELAUNCH = false`.
-Samples disappear automatically and every page becomes indexable. Then submit
-`https://seotrendnow.online/sitemap-index.xml` in Google Search Console.
+Only set it to `true` to preview the samples on your own computer. Never push it that way:
+every page would get `noindex`, and Google would start dropping the site from search.
 
 ---
 
@@ -68,6 +65,9 @@ Copy any file in `src/content/case-studies/`, rename it (the name becomes `/resu
 replace the bracketed text, and remove `sample: true`. `order` sets its position on the
 Results page; `featured: true` puts it in the "Behind the strategy" slot. Screenshots go next
 to the file and are referenced like `cardImage: ./images/clinic-gsc.png`.
+
+Set `date` to the day you publish it, and `updated` when you make a real change. Both go into
+the schema and the sitemap.
 
 The "Services behind this result" links fill themselves in. `tags` picks the industry page
 (`Dental`, `Home Services` or `Legal`) and the words in `services` pick the service pages.

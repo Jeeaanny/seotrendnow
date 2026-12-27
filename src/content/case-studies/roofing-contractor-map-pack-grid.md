@@ -1,4 +1,6 @@
 ---
+date: 2026-11-18
+updated: 2026-12-27
 order: 4
 featured: false
 title: "How a Roofing Contractor More Than Tripled Its Top-3 Map Pack Coverage"

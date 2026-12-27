@@ -6,6 +6,7 @@
   --navy-ink: #001c44; /* darker navy for text on yellow, for maximum contrast */
   --blue: #3354ff;
   --blue-dark: #1f3bd6;
+  --blue-soft: #5F76FF; /* large step numbers (01, 02...): at least 3:1 on white and cream */
   --yellow: #ffca00;
   --slate: #1F2233;
   --mist: #f0f2ff;

@@ -1,4 +1,6 @@
 ---
+date: 2026-11-18
+updated: 2026-12-27
 order: 3
 featured: false
 title: "How a Junk Removal Company Got 75% More Google Searches in Its First 30 Days"

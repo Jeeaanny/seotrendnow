@@ -129,7 +129,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     description: 'Keyword research, keyword mapping, cannibalization audits, topic clusters and content calendars that turn blog and service pages into booked inquiries.',
     intro: 'Give every page one clear job, stop your own pages from competing, and publish content that answers what your customers search for. Built for home service businesses, clinics and other local businesses.',
     icon: 'grid',
-    caseTags: ['Content'],
+    caseTags: ['Content Strategy'],
     bestFor: [
       'Businesses with a blog that brings traffic but no inquiries',
       'Service pages stuck on page two',

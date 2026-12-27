@@ -1,4 +1,6 @@
 ---
+date: 2026-11-18
+updated: 2026-12-27
 order: 5
 featured: false
 title: "How a Personal Injury Law Firm Got Named First in Google's AI Overview"

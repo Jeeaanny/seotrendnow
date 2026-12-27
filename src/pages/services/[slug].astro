@@ -99,7 +99,7 @@ const icons: Record<string, string> = {
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
 {s.process.map((p, i) => (
 <li style={`display: flex; flex-direction: column; gap: 10px; border-top: 4px solid ${i === s.process.length - 1 ? '#FFCA00' : '#3354FF'}; padding-top: 20px`}>
-<span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 34px; color: #DDE1FF; line-height: 1">{String(i + 1).padStart(2, '0')}</span>
+<span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 34px; color: var(--blue-soft); line-height: 1">{String(i + 1).padStart(2, '0')}</span>
 <h3 class="h3" style="color: #0B2A6F">{p.title}</h3>
 <p style="margin: 0; font-size: 16px">{p.text}</p>
 </li>

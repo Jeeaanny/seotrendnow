@@ -35,11 +35,14 @@ const schema = [{
   '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
   url: new URL(`/results/${cs.id}/`, SITE.domain).href, author: authorRef, publisher: publisherRef,
   about: d.services,
+  image: new URL(ogImage ?? '/og-image.png', SITE.domain).href,
+  ...(d.date ? { datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString() } : {}),
 }];
 const tagCss = `.tag{font-size:13px;font-weight:600;padding:4px 12px;border-radius:100px;background:rgba(255,255,255,0.1);color:#FFFFFF;border:1px solid #334969}`;
 ---
 <BaseLayout title={d.seoTitle ?? `${d.title} | SEOTrendNow`} description={d.description} ogType="article" ogImage={ogImage} schema={schema}
-  breadcrumb={[{ name: 'Results', url: '/results/' }, { name: d.title, url: `/results/${cs.id}/` }]}>
+  breadcrumb={[{ name: 'Results', url: '/results/' }, { name: d.title, url: `/results/${cs.id}/` }]}
+  publishedTime={d.date?.toISOString()} modifiedTime={(d.updated ?? d.date)?.toISOString()}>
 <Fragment slot="head"><style is:inline set:html={caseStudyCss + tagCss}></style></Fragment>
 
 <section class="band" style="color: #FFFFFF">
@@ -84,7 +87,7 @@ const tagCss = `.tag{font-size:13px;font-weight:600;padding:4px 12px;border-radi
 <div><h2 class="h2" style="color: #0B2A6F">What I did, step <span class="acc">by step</span></h2></div>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px">
 {d.steps.map((s, i) => (
-<li class="soft" style="background: #FFFFFF; border-radius: 26px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 32px; color: #DDE1FF; line-height: 1">{String(i + 1).padStart(2, '0')}</span><h3 class="h3" style="color: #0B2A6F">{s.title}</h3><p style="margin: 0; font-size: 15px">{s.text}</p></li>
+<li class="soft" style="background: #FFFFFF; border-radius: 26px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Archivo, system-ui, sans-serif; font-weight: 800; font-size: 32px; color: var(--blue-soft); line-height: 1">{String(i + 1).padStart(2, '0')}</span><h3 class="h3" style="color: #0B2A6F">{s.title}</h3><p style="margin: 0; font-size: 15px">{s.text}</p></li>
 ))}
 </ol>
 </div>

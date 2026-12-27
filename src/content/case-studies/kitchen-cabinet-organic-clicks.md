@@ -1,4 +1,6 @@
 ---
+date: 2026-11-17
+updated: 2026-12-27
 order: 2
 featured: false
 title: "How a Kitchen Cabinet Supplier More Than Doubled Its Organic Clicks in 6 Months"
